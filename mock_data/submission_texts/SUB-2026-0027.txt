@@ -1,0 +1,56 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0027
+Date Received: 2026-02-05
+Broker: USI Insurance (Jennifer Lee)
+Broker Email: jennifer.lee@usiinsurance.com
+
+APPLICANT INFORMATION:
+Insured Name: Bayfront Development Co (Seattle)
+DBA: None
+FEIN: 74-3829240
+Contact: David Park
+Phone: (794) 357-3804
+
+PROPERTY DETAILS:
+Address: 2797 Cedar Blvd, Seattle, WA 98101
+Construction Type: Wood Frame
+Year Built: 1983
+Square Footage: 22,672 sq ft
+Number of Stories: 10
+Occupancy Type: Data Center
+Roof Type: Metal
+Roof Age: 27 years
+Parking Spaces: 483
+
+COVERAGE REQUESTED:
+Coverage Type: Workers Comp
+Total Insured Value (TIV): $17,317,837
+Requested Coverage Limit: $13,142,343
+Deductible: $100,000
+Effective Date: 2026-02-27
+Expiration Date: 2027-02-27
+
+SAFETY & LOSS PREVENTION:
+Equipment: None reported
+Last Inspection Date: 2025-11-03
+Inspection Grade: A
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2025-02-12   Electrical         $     27,130  Electrical incident resulting in $27,130 in damages.
+2024-02-17   Electrical         $     10,454  Electrical incident resulting in $10,454 in damages.
+2023-10-19   Slip and Fall      $     33,595  Customer/visitor slip on wet floor. Medical and legal costs 
+2023-01-13   Flooding           $    176,310  Flash flood causing ground floor inundation. Total loss $176
+2022-09-02   Vehicle Impact     $      5,782  Vehicle Impact incident resulting in $5,782 in damages.
+2022-08-09   Flooding           $     29,287  Storm surge causing ground floor inundation. Total loss $29,
+2021-07-18   Water Damage       $     81,077  Water intrusion from roof leak causing damage to inventory. 
+2021-04-04   Pipe Burst         $     74,377  Pipe Burst incident resulting in $74,377 in damages.
+
+Total Incurred Losses: $438,012 across 8 claim(s)
+
+ADDITIONAL NOTES:
+Building recently renovated with new HVAC and electrical systems.
+
+--- END OF SUBMISSION ---

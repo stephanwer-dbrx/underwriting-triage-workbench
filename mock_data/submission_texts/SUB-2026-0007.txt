@@ -1,0 +1,49 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0007
+Date Received: 2026-02-12
+Broker: USI Insurance (Jennifer Lee)
+Broker Email: jennifer.lee@usiinsurance.com
+
+APPLICANT INFORMATION:
+Insured Name: Coastal Holdings Inc (San Diego)
+DBA: San Diego Manufacturing Center
+FEIN: 92-9546409
+Contact: Maria Lopez
+Phone: (895) 749-6425
+
+PROPERTY DETAILS:
+Address: 7811 Walnut St, San Diego, CA 92101
+Construction Type: Frame
+Year Built: 2013
+Square Footage: 60,438 sq ft
+Number of Stories: 2
+Occupancy Type: Manufacturing
+Roof Type: Single-Ply
+Roof Age: 10 years
+Parking Spaces: 145
+
+COVERAGE REQUESTED:
+Coverage Type: Property
+Total Insured Value (TIV): $2,088,093
+Requested Coverage Limit: $1,875,128
+Deductible: $50,000
+Effective Date: 2026-03-15
+Expiration Date: 2027-03-15
+
+SAFETY & LOSS PREVENTION:
+Equipment: None reported
+Last Inspection Date: 2024-04-01
+Inspection Grade: C
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2022-12-09   Lightning Strike   $     21,557  Lightning Strike incident resulting in $21,557 in damages.
+
+Total Incurred Losses: $21,557 across 1 claim(s)
+
+ADDITIONAL NOTES:
+Applicant expanding operations; expects to add 2 additional locations next year.
+
+--- END OF SUBMISSION ---

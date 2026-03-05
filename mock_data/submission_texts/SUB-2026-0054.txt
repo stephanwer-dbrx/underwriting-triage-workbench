@@ -1,0 +1,53 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0054
+Date Received: 2026-01-10
+Broker: Brown & Brown (Emily Davis)
+Broker Email: emily.davis@brownbrown.com
+
+APPLICANT INFORMATION:
+Insured Name: Summit Property Management (Key West)
+DBA: None
+FEIN: 97-7403346
+Contact: David Park
+Phone: (505) 623-1885
+
+PROPERTY DETAILS:
+Address: 6189 Spruce Ct, Key West, FL 33040
+Construction Type: Tilt-Up Concrete
+Year Built: 1992
+Square Footage: 16,071 sq ft
+Number of Stories: 14
+Occupancy Type: Warehouse
+Roof Type: Single-Ply
+Roof Age: 7 years
+Parking Spaces: 185
+
+COVERAGE REQUESTED:
+Coverage Type: Commercial Auto
+Total Insured Value (TIV): $43,073,644
+Requested Coverage Limit: $37,692,556
+Deductible: $100,000
+Effective Date: 2026-02-23
+Expiration Date: 2027-02-23
+
+SAFETY & LOSS PREVENTION:
+Equipment: Backup Generator, Security Cameras, Emergency Lighting, Fire Extinguishers
+Last Inspection Date: 2025-06-01
+Inspection Grade: A
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2023-09-30   Mold               $      6,769  Mold incident resulting in $6,769 in damages.
+2023-09-26   Electrical         $     42,355  Electrical incident resulting in $42,355 in damages.
+2023-01-06   Mold               $     13,348  Mold incident resulting in $13,348 in damages.
+2021-12-09   Fire               $    456,931  Electrical panel fire resulting in extensive damage to struc
+2021-01-29   Electrical         $     35,801  Electrical incident resulting in $35,801 in damages.
+
+Total Incurred Losses: $555,204 across 5 claim(s)
+
+ADDITIONAL NOTES:
+Tenant is requesting expedited quote - competing offer from another carrier.
+
+--- END OF SUBMISSION ---

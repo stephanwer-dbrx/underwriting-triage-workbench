@@ -1,0 +1,54 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0020
+Date Received: 2026-01-26
+Broker: AssuredPartners (Lisa Taylor)
+Broker Email: lisa.taylor@assuredpartners.com
+
+APPLICANT INFORMATION:
+Insured Name: Golden Gate Ventures (Denver)
+DBA: None
+FEIN: 32-9289908
+Contact: Maria Lopez
+Phone: (972) 777-8354
+
+PROPERTY DETAILS:
+Address: 8455 Birch Way, Denver, CO 80201
+Construction Type: Wood Frame
+Year Built: 1999
+Square Footage: 40,716 sq ft
+Number of Stories: 15
+Occupancy Type: Data Center
+Roof Type: Modified Bitumen
+Roof Age: 21 years
+Parking Spaces: 329
+
+COVERAGE REQUESTED:
+Coverage Type: BOP
+Total Insured Value (TIV): $16,355,734
+Requested Coverage Limit: $11,953,446
+Deductible: $25,000
+Effective Date: 2026-02-20
+Expiration Date: 2027-02-20
+
+SAFETY & LOSS PREVENTION:
+Equipment: Emergency Lighting, Security Cameras, Backup Generator, Sprinkler System, Burglar Alarm
+Last Inspection Date: 2024-09-06
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2025-06-19   Slip and Fall      $     39,759  Customer/visitor trip on uneven surface. Medical and legal c
+2024-06-13   Roof Collapse      $    290,849  Roof structural failure due to snow load. Rebuild cost $290,
+2023-07-12   Fire               $    450,180  Kitchen fire resulting in partial damage to structure. Total
+2023-01-16   Electrical         $     19,539  Electrical incident resulting in $19,539 in damages.
+2022-08-05   Slip and Fall      $     48,430  Customer/visitor trip on uneven surface. Medical and legal c
+2021-09-22   Roof Collapse      $    396,633  Roof structural failure due to storm damage. Rebuild cost $3
+
+Total Incurred Losses: $1,245,390 across 6 claim(s)
+
+ADDITIONAL NOTES:
+Building shares wall with adjacent restaurant - fire exposure concern.
+
+--- END OF SUBMISSION ---

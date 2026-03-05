@@ -1,0 +1,50 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0055
+Date Received: 2026-01-14
+Broker: BroadStreet Partners (Matthew Johnson)
+Broker Email: matthew.johnson@broadstreetpartners.com
+
+APPLICANT INFORMATION:
+Insured Name: Sunrise Properties LLC (Charlotte)
+DBA: None
+FEIN: 63-8454356
+Contact: Maria Lopez
+Phone: (326) 760-5140
+
+PROPERTY DETAILS:
+Address: 6106 Main St, Charlotte, NC 28201
+Construction Type: Reinforced Concrete
+Year Built: 1987
+Square Footage: 14,736 sq ft
+Number of Stories: 12
+Occupancy Type: Warehouse
+Roof Type: Single-Ply
+Roof Age: 23 years
+Parking Spaces: 361
+
+COVERAGE REQUESTED:
+Coverage Type: Umbrella
+Total Insured Value (TIV): $40,357,569
+Requested Coverage Limit: $40,293,161
+Deductible: $250,000
+Effective Date: 2026-03-10
+Expiration Date: 2027-03-10
+
+SAFETY & LOSS PREVENTION:
+Equipment: None reported
+Last Inspection Date: 2025-01-28
+Inspection Grade: C
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-09-17   Fire               $    372,331  Electrical panel fire resulting in partial damage to structu
+2024-06-01   Theft              $     18,235  Break-in resulting in loss of inventory. Claimed amount $18,
+
+Total Incurred Losses: $390,566 across 2 claim(s)
+
+ADDITIONAL NOTES:
+Applicant expanding operations; expects to add 2 additional locations next year.
+
+--- END OF SUBMISSION ---

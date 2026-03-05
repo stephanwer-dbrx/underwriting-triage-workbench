@@ -1,0 +1,51 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0013
+Date Received: 2026-01-30
+Broker: Aon Risk Solutions (Sarah Chen)
+Broker Email: sarah.chen@aonrisksolutions.com
+
+APPLICANT INFORMATION:
+Insured Name: Emerald City Realty (Mobile)
+DBA: None
+FEIN: 96-5521644
+Contact: David Park
+Phone: (241) 981-3870
+
+PROPERTY DETAILS:
+Address: 8299 Valley Rd, Mobile, AL 36601
+Construction Type: Reinforced Concrete
+Year Built: 2011
+Square Footage: 86,494 sq ft
+Number of Stories: 9
+Occupancy Type: Multi-Family Residential
+Roof Type: Metal
+Roof Age: 3 years
+Parking Spaces: 309
+
+COVERAGE REQUESTED:
+Coverage Type: Commercial Auto
+Total Insured Value (TIV): $41,014,536
+Requested Coverage Limit: $31,790,792
+Deductible: $5,000
+Effective Date: 2026-03-28
+Expiration Date: 2027-03-28
+
+SAFETY & LOSS PREVENTION:
+Equipment: Backup Generator, Fire Alarm, Hurricane Shutters, Security Cameras, Burglar Alarm
+Last Inspection Date: 2024-12-26
+Inspection Grade: C
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-10-04   Fire               $    474,699  Kitchen fire resulting in significant damage to structure. T
+2024-07-04   Vehicle Impact     $      4,382  Vehicle Impact incident resulting in $4,382 in damages.
+2022-10-25   Fire               $    430,037  Kitchen fire resulting in extensive damage to structure. Tot
+
+Total Incurred Losses: $909,118 across 3 claim(s)
+
+ADDITIONAL NOTES:
+Building recently renovated with new HVAC and electrical systems.
+
+--- END OF SUBMISSION ---

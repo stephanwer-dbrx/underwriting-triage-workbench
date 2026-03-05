@@ -1,0 +1,51 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0030
+Date Received: 2026-02-22
+Broker: Aon Risk Solutions (Sarah Chen)
+Broker Email: sarah.chen@aonrisksolutions.com
+
+APPLICANT INFORMATION:
+Insured Name: Sapphire Holdings Corp (Portland)
+DBA: None
+FEIN: 46-6388299
+Contact: Robert Kim
+Phone: (861) 260-2465
+
+PROPERTY DETAILS:
+Address: 1741 Sunset Blvd, Portland, OR 97201
+Construction Type: Wood Frame
+Year Built: 2015
+Square Footage: 38,036 sq ft
+Number of Stories: 10
+Occupancy Type: Restaurant
+Roof Type: Shingle
+Roof Age: 1 years
+Parking Spaces: 477
+
+COVERAGE REQUESTED:
+Coverage Type: General Liability
+Total Insured Value (TIV): $847,720
+Requested Coverage Limit: $838,696
+Deductible: $10,000
+Effective Date: 2026-04-18
+Expiration Date: 2027-04-18
+
+SAFETY & LOSS PREVENTION:
+Equipment: Security Cameras, Sprinkler System, Fire Extinguishers
+Last Inspection Date: 2024-07-13
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2025-03-14   Slip and Fall      $      3,455  Customer/visitor fall on stairs. Medical and legal costs $3,
+2022-07-13   Theft              $      8,382  Break-in resulting in loss of electronics. Claimed amount $8
+2021-12-26   Roof Collapse      $    473,867  Roof structural failure due to snow load. Rebuild cost $473,
+
+Total Incurred Losses: $485,704 across 3 claim(s)
+
+ADDITIONAL NOTES:
+Applicant expanding operations; expects to add 2 additional locations next year.
+
+--- END OF SUBMISSION ---

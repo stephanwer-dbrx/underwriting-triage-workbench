@@ -1,0 +1,49 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0025
+Date Received: 2026-02-17
+Broker: USI Insurance (Jennifer Lee)
+Broker Email: jennifer.lee@usiinsurance.com
+
+APPLICANT INFORMATION:
+Insured Name: Trident Real Estate (Springfield)
+DBA: None
+FEIN: 77-7156398
+Contact: Maria Lopez
+Phone: (521) 865-5566
+
+PROPERTY DETAILS:
+Address: 2168 Elm Dr, Springfield, IL 62701
+Construction Type: Masonry
+Year Built: 2001
+Square Footage: 10,489 sq ft
+Number of Stories: 2
+Occupancy Type: Office
+Roof Type: Modified Bitumen
+Roof Age: 6 years
+Parking Spaces: 265
+
+COVERAGE REQUESTED:
+Coverage Type: Workers Comp
+Total Insured Value (TIV): $41,107,226
+Requested Coverage Limit: $30,667,283
+Deductible: $50,000
+Effective Date: 2026-03-26
+Expiration Date: 2027-03-26
+
+SAFETY & LOSS PREVENTION:
+Equipment: Flood Barriers, Fire Alarm, Smoke Detectors
+Last Inspection Date: 2025-03-11
+Inspection Grade: D
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2022-03-16   Roof Collapse      $    174,724  Roof partial collapse due to snow load. Rebuild cost $174,72
+
+Total Incurred Losses: $174,724 across 1 claim(s)
+
+ADDITIONAL NOTES:
+Applicant expanding operations; expects to add 2 additional locations next year.
+
+--- END OF SUBMISSION ---

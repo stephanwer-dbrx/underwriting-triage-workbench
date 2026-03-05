@@ -1,0 +1,51 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0032
+Date Received: 2026-01-08
+Broker: Patriot National (Andrew Moore)
+Broker Email: andrew.moore@patriotnational.com
+
+APPLICANT INFORMATION:
+Insured Name: Trident Real Estate (Mobile)
+DBA: None
+FEIN: 60-5269083
+Contact: John Smith
+Phone: (963) 423-2196
+
+PROPERTY DETAILS:
+Address: 3465 Industrial Pkwy, Mobile, AL 36601
+Construction Type: Frame
+Year Built: 1966
+Square Footage: 36,588 sq ft
+Number of Stories: 7
+Occupancy Type: Medical Office
+Roof Type: Modified Bitumen
+Roof Age: 3 years
+Parking Spaces: 287
+
+COVERAGE REQUESTED:
+Coverage Type: Property
+Total Insured Value (TIV): $34,943,479
+Requested Coverage Limit: $28,815,349
+Deductible: $100,000
+Effective Date: 2026-02-26
+Expiration Date: 2027-02-26
+
+SAFETY & LOSS PREVENTION:
+Equipment: None reported
+Last Inspection Date: 2024-08-06
+Inspection Grade: A
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-08-31   Electrical         $      8,774  Electrical incident resulting in $8,774 in damages.
+2023-12-26   Vandalism          $     16,051  Vandalism incident resulting in $16,051 in damages.
+2022-08-11   Vandalism          $     12,795  Vandalism incident resulting in $12,795 in damages.
+
+Total Incurred Losses: $37,620 across 3 claim(s)
+
+ADDITIONAL NOTES:
+Property located in flood zone AE - requires separate flood coverage.
+
+--- END OF SUBMISSION ---

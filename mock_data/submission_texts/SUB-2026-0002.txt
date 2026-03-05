@@ -1,0 +1,50 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0002
+Date Received: 2026-02-28
+Broker: Aon Risk Solutions (Sarah Chen)
+Broker Email: sarah.chen@aonrisksolutions.com
+
+APPLICANT INFORMATION:
+Insured Name: Pacific Ventures Corp (Portland)
+DBA: None
+FEIN: 80-5918715
+Contact: Sarah Jones
+Phone: (833) 570-4150
+
+PROPERTY DETAILS:
+Address: 2647 Birch Way, Portland, OR 97201
+Construction Type: Wood Frame
+Year Built: 1968
+Square Footage: 92,165 sq ft
+Number of Stories: 2
+Occupancy Type: Office
+Roof Type: Modified Bitumen
+Roof Age: 8 years
+Parking Spaces: 405
+
+COVERAGE REQUESTED:
+Coverage Type: BOP
+Total Insured Value (TIV): $41,015,368
+Requested Coverage Limit: $31,965,583
+Deductible: $5,000
+Effective Date: 2026-04-17
+Expiration Date: 2027-04-17
+
+SAFETY & LOSS PREVENTION:
+Equipment: None reported
+Last Inspection Date: 2025-04-08
+Inspection Grade: A
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2023-12-30   Lightning Strike   $     17,043  Lightning Strike incident resulting in $17,043 in damages.
+2023-02-18   Slip and Fall      $     30,714  Customer/visitor fall on stairs. Medical and legal costs $30
+
+Total Incurred Losses: $47,757 across 2 claim(s)
+
+ADDITIONAL NOTES:
+Applicant expanding operations; expects to add 2 additional locations next year.
+
+--- END OF SUBMISSION ---

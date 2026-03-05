@@ -1,0 +1,54 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0016
+Date Received: 2026-01-07
+Broker: Marsh McLennan (James Mitchell)
+Broker Email: james.mitchell@marshmclennan.com
+
+APPLICANT INFORMATION:
+Insured Name: Sapphire Holdings Corp (Phoenix)
+DBA: None
+FEIN: 87-6910964
+Contact: Jane Doe
+Phone: (851) 394-5106
+
+PROPERTY DETAILS:
+Address: 5981 Industrial Pkwy, Phoenix, AZ 85001
+Construction Type: Wood Frame
+Year Built: 1992
+Square Footage: 105,758 sq ft
+Number of Stories: 13
+Occupancy Type: Warehouse
+Roof Type: Modified Bitumen
+Roof Age: 4 years
+Parking Spaces: 472
+
+COVERAGE REQUESTED:
+Coverage Type: Umbrella
+Total Insured Value (TIV): $18,920,066
+Requested Coverage Limit: $13,290,010
+Deductible: $250,000
+Effective Date: 2026-02-28
+Expiration Date: 2027-02-28
+
+SAFETY & LOSS PREVENTION:
+Equipment: Sprinkler System, Smoke Detectors, Backup Generator, Hurricane Shutters, Flood Barriers
+Last Inspection Date: 2024-11-24
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2025-09-04   Vehicle Impact     $     41,347  Vehicle Impact incident resulting in $41,347 in damages.
+2025-07-06   Fire               $    270,540  Kitchen fire resulting in partial damage to structure. Total
+2024-06-03   Theft              $     43,444  Break-in resulting in loss of cash and valuables. Claimed am
+2024-01-04   Fire               $    263,438  Kitchen fire resulting in extensive damage to structure. Tot
+2021-08-26   Fire               $    148,102  Electrical panel fire resulting in significant damage to str
+2021-07-04   Slip and Fall      $     22,411  Customer/visitor slip on wet floor. Medical and legal costs 
+
+Total Incurred Losses: $789,282 across 6 claim(s)
+
+ADDITIONAL NOTES:
+Located within 1 mile of active wildfire zone per CAL FIRE maps.
+
+--- END OF SUBMISSION ---

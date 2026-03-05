@@ -1,0 +1,54 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0059
+Date Received: 2026-02-25
+Broker: Willis Towers Watson (Robert Williams)
+Broker Email: robert.williams@willistowerswatson.com
+
+APPLICANT INFORMATION:
+Insured Name: Sapphire Holdings Corp (Hartford)
+DBA: None
+FEIN: 98-3913368
+Contact: Sarah Jones
+Phone: (331) 306-7347
+
+PROPERTY DETAILS:
+Address: 2118 River Rd, Hartford, CT 06101
+Construction Type: Wood Frame
+Year Built: 2019
+Square Footage: 3,137 sq ft
+Number of Stories: 10
+Occupancy Type: Data Center
+Roof Type: Metal
+Roof Age: 5 years
+Parking Spaces: 461
+
+COVERAGE REQUESTED:
+Coverage Type: Commercial Auto
+Total Insured Value (TIV): $36,092,148
+Requested Coverage Limit: $33,235,966
+Deductible: $100,000
+Effective Date: 2026-04-17
+Expiration Date: 2027-04-17
+
+SAFETY & LOSS PREVENTION:
+Equipment: Hurricane Shutters, Burglar Alarm, Smoke Detectors
+Last Inspection Date: 2024-10-21
+Inspection Grade: C
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-10-12   Lightning Strike   $     35,989  Lightning Strike incident resulting in $35,989 in damages.
+2024-10-09   Wind/Hail          $     51,612  Hurricane damage to roof and exterior. Siding damaged. Repai
+2023-02-21   Vandalism          $     28,300  Vandalism incident resulting in $28,300 in damages.
+2022-08-26   Vehicle Impact     $      9,740  Vehicle Impact incident resulting in $9,740 in damages.
+2022-07-01   Mold               $     11,547  Mold incident resulting in $11,547 in damages.
+2021-07-29   Roof Collapse      $    480,100  Roof structural failure due to age deterioration. Rebuild co
+
+Total Incurred Losses: $617,288 across 6 claim(s)
+
+ADDITIONAL NOTES:
+Insured has been with current carrier for 15+ years; shopping due to premium increase.
+
+--- END OF SUBMISSION ---

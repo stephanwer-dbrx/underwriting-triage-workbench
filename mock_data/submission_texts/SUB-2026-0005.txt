@@ -1,0 +1,51 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0005
+Date Received: 2026-01-25
+Broker: Hub International (David Thompson)
+Broker Email: david.thompson@hubinternational.com
+
+APPLICANT INFORMATION:
+Insured Name: Summit Property Management (New Orleans)
+DBA: None
+FEIN: 50-1959074
+Contact: John Smith
+Phone: (798) 688-9238
+
+PROPERTY DETAILS:
+Address: 135 Palm Ave, New Orleans, LA 70112
+Construction Type: Tilt-Up Concrete
+Year Built: 2013
+Square Footage: 147,691 sq ft
+Number of Stories: 9
+Occupancy Type: Warehouse
+Roof Type: Built-Up
+Roof Age: 9 years
+Parking Spaces: 51
+
+COVERAGE REQUESTED:
+Coverage Type: Professional Liability
+Total Insured Value (TIV): $44,917,431
+Requested Coverage Limit: $41,122,917
+Deductible: $10,000
+Effective Date: 2026-02-26
+Expiration Date: 2027-02-26
+
+SAFETY & LOSS PREVENTION:
+Equipment: Fire Alarm
+Last Inspection Date: 2024-04-02
+Inspection Grade: A
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-10-14   Theft              $     27,461  Break-in resulting in loss of electronics. Claimed amount $2
+2024-06-26   Roof Collapse      $     77,418  Roof partial collapse due to age deterioration. Rebuild cost
+2022-06-19   Theft              $     44,891  Break-in resulting in loss of equipment. Claimed amount $44,
+
+Total Incurred Losses: $149,770 across 3 claim(s)
+
+ADDITIONAL NOTES:
+Insured has been with current carrier for 15+ years; shopping due to premium increase.
+
+--- END OF SUBMISSION ---

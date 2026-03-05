@@ -1,0 +1,49 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0026
+Date Received: 2026-01-26
+Broker: Patriot National (Andrew Moore)
+Broker Email: andrew.moore@patriotnational.com
+
+APPLICANT INFORMATION:
+Insured Name: Heritage Buildings LLC (Wilmington)
+DBA: None
+FEIN: 56-7189302
+Contact: Maria Lopez
+Phone: (764) 332-2412
+
+PROPERTY DETAILS:
+Address: 1163 Valley Rd, Wilmington, NC 28401
+Construction Type: Frame
+Year Built: 1992
+Square Footage: 47,636 sq ft
+Number of Stories: 5
+Occupancy Type: Hotel
+Roof Type: Modified Bitumen
+Roof Age: 24 years
+Parking Spaces: 255
+
+COVERAGE REQUESTED:
+Coverage Type: Workers Comp
+Total Insured Value (TIV): $24,759,329
+Requested Coverage Limit: $21,110,465
+Deductible: $5,000
+Effective Date: 2026-02-17
+Expiration Date: 2027-02-17
+
+SAFETY & LOSS PREVENTION:
+Equipment: Fire Extinguishers, Fire Alarm, Security Cameras
+Last Inspection Date: 2025-01-12
+Inspection Grade: A
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2023-07-11   Vehicle Impact     $     45,571  Vehicle Impact incident resulting in $45,571 in damages.
+
+Total Incurred Losses: $45,571 across 1 claim(s)
+
+ADDITIONAL NOTES:
+Previous carrier non-renewed due to frequency of claims.
+
+--- END OF SUBMISSION ---

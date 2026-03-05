@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Underwriting Triage Workbench</title>
+    <style>
+        :root {
+            --primary: #1b3a4b;
+            --primary-light: #2d5f7a;
+            --accent: #e07a2f;
+            --danger: #c0392b;
+            --success: #27ae60;
+            --warning: #f39c12;
+            --bg: #f5f6fa;
+            --card: #ffffff;
+            --text: #2c3e50;
+            --text-light: #7f8c8d;
+            --border: #e0e4e8;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.5;
+        }
+
+        /* Header */
+        .header {
+            background: var(--primary);
+            color: white;
+            padding: 16px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        .header h1 { font-size: 20px; font-weight: 600; }
+        .header-subtitle { font-size: 13px; opacity: 0.8; }
+
+        /* Stats Bar */
+        .stats-bar {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 12px;
+            padding: 16px 24px;
+            background: white;
+            border-bottom: 1px solid var(--border);
+        }
+        .stat-card {
+            text-align: center;
+            padding: 12px 8px;
+            border-radius: 8px;
+            background: var(--bg);
+        }
+        .stat-value { font-size: 28px; font-weight: 700; color: var(--primary); }
+        .stat-label { font-size: 11px; text-transform: uppercase; color: var(--text-light); letter-spacing: 0.5px; }
+        .stat-card.high .stat-value { color: var(--danger); }
+        .stat-card.medium .stat-value { color: var(--warning); }
+        .stat-card.low .stat-value { color: var(--success); }
+
+        /* Layout */
+        .main-layout {
+            display: grid;
+            grid-template-columns: 1fr 420px;
+            height: calc(100vh - 160px);
+        }
+
+        /* Queue Panel */
+        .queue-panel {
+            overflow-y: auto;
+            padding: 16px 24px;
+        }
+        .filters {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+        }
+        .filter-btn {
+            padding: 6px 14px;
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            background: white;
+            cursor: pointer;
+            font-size: 13px;
+            transition: all 0.15s;
+        }
+        .filter-btn:hover { border-color: var(--primary); color: var(--primary); }
+        .filter-btn.active { background: var(--primary); color: white; border-color: var(--primary); }
+
+        /* Submission Row */
+        .submission-row {
+            display: grid;
+            grid-template-columns: 100px 1fr 90px 80px 90px 120px;
+            align-items: center;
+            padding: 12px 16px;
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            margin-bottom: 8px;
+            cursor: pointer;
+            transition: all 0.15s;
+            gap: 12px;
+        }
+        .submission-row:hover { border-color: var(--primary-light); box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .submission-row.selected { border-color: var(--accent); border-width: 2px; }
+        .submission-row.status-FAST_TRACKED { border-left: 4px solid var(--success); }
+        .submission-row.status-DECLINED { border-left: 4px solid var(--danger); opacity: 0.7; }
+        .submission-row.status-REFERRED { border-left: 4px solid var(--warning); }
+
+        .sub-id { font-weight: 600; font-size: 13px; color: var(--primary); }
+        .sub-info { overflow: hidden; }
+        .sub-name { font-weight: 500; font-size: 14px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .sub-location { font-size: 12px; color: var(--text-light); }
+        .sub-tiv { font-size: 13px; font-weight: 500; text-align: right; }
+
+        .risk-badge {
+            display: inline-block;
+            padding: 3px 10px;
+            border-radius: 12px;
+            font-size: 11px;
+            font-weight: 600;
+            text-align: center;
+        }
+        .risk-badge.High { background: #fde8e8; color: var(--danger); }
+        .risk-badge.Medium { background: #fef3e0; color: #e67e22; }
+        .risk-badge.Low { background: #e8f8f0; color: var(--success); }
+
+        .score-bar {
+            width: 60px;
+            height: 8px;
+            background: #ecf0f1;
+            border-radius: 4px;
+            overflow: hidden;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .score-fill {
+            height: 100%;
+            border-radius: 4px;
+            transition: width 0.3s;
+        }
+        .score-fill.high { background: var(--danger); }
+        .score-fill.medium { background: var(--warning); }
+        .score-fill.low { background: var(--success); }
+        .score-text { font-size: 13px; font-weight: 600; margin-left: 4px; }
+
+        .status-badge {
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            font-weight: 500;
+            text-align: center;
+        }
+        .status-badge.PENDING { background: #eef2f7; color: #5d6d7e; }
+        .status-badge.FAST_TRACKED { background: #e8f8f0; color: var(--success); }
+        .status-badge.DECLINED { background: #fde8e8; color: var(--danger); }
+        .status-badge.REFERRED { background: #fef3e0; color: #e67e22; }
+        .status-badge.IN_REVIEW { background: #e8f0fe; color: #2980b9; }
+
+        /* Detail Panel */
+        .detail-panel {
+            background: white;
+            border-left: 1px solid var(--border);
+            overflow-y: auto;
+            padding: 20px;
+        }
+        .detail-panel.empty {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-light);
+            font-size: 14px;
+        }
+        .detail-header {
+            margin-bottom: 20px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--border);
+        }
+        .detail-header h2 { font-size: 16px; margin-bottom: 4px; }
+        .detail-section { margin-bottom: 20px; }
+        .detail-section h3 {
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--text-light);
+            margin-bottom: 8px;
+        }
+
+        .risk-summary {
+            background: #fef9f3;
+            border: 1px solid #f0dcc4;
+            border-radius: 8px;
+            padding: 12px;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .score-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+        }
+        .score-item {
+            background: var(--bg);
+            padding: 8px 12px;
+            border-radius: 6px;
+        }
+        .score-item-label { font-size: 11px; color: var(--text-light); }
+        .score-item-value { font-size: 16px; font-weight: 600; }
+
+        .detail-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 6px 0;
+            font-size: 13px;
+            border-bottom: 1px solid #f5f6fa;
+        }
+        .detail-row-label { color: var(--text-light); }
+        .detail-row-value { font-weight: 500; }
+
+        /* Action Buttons */
+        .action-buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+        .action-btn {
+            padding: 10px 8px;
+            border: none;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+        .action-btn:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(0,0,0,0.15); }
+        .action-btn:disabled { opacity: 0.5; cursor: not-allowed; transform: none; box-shadow: none; }
+        .action-btn.fast-track { background: var(--success); color: white; }
+        .action-btn.refer { background: var(--warning); color: white; }
+        .action-btn.decline { background: var(--danger); color: white; }
+
+        /* Notes */
+        .note-input {
+            width: 100%;
+            padding: 8px 12px;
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            font-size: 13px;
+            resize: vertical;
+            min-height: 60px;
+            margin-bottom: 8px;
+            font-family: inherit;
+        }
+        .note-item {
+            padding: 10px 12px;
+            background: var(--bg);
+            border-radius: 6px;
+            margin-bottom: 8px;
+            font-size: 13px;
+        }
+        .note-meta {
+            font-size: 11px;
+            color: var(--text-light);
+            margin-bottom: 4px;
+        }
+        .note-action-badge {
+            display: inline-block;
+            padding: 1px 6px;
+            border-radius: 3px;
+            font-size: 10px;
+            font-weight: 600;
+            margin-left: 4px;
+        }
+        .note-action-badge.FAST_TRACK { background: #e8f8f0; color: var(--success); }
+        .note-action-badge.DECLINE { background: #fde8e8; color: var(--danger); }
+        .note-action-badge.REFER { background: #fef3e0; color: #e67e22; }
+        .note-action-badge.COMMENT { background: #eef2f7; color: #5d6d7e; }
+
+        .loading { text-align: center; padding: 40px; color: var(--text-light); }
+        .error-banner { background: #fde8e8; color: var(--danger); padding: 10px 24px; font-size: 13px; text-align: center; }
+        .action-btn.loading-btn { opacity: 0.6; pointer-events: none; }
+
+        @media (max-width: 900px) {
+            .main-layout { grid-template-columns: 1fr; height: auto; }
+            .detail-panel { border-left: none; border-top: 1px solid var(--border); min-height: 50vh; }
+            .submission-row { grid-template-columns: 80px 1fr 70px 70px; font-size: 12px; }
+            .submission-row .sub-tiv, .submission-row .status-badge { display: none; }
+            .stats-bar { grid-template-columns: repeat(4, 1fr); }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div>
+            <h1>Underwriting Triage Workbench</h1>
+            <div class="header-subtitle">Intelligent Submission Review & Triage</div>
+        </div>
+        <div style="font-size:13px; opacity:0.8;">
+            <span id="last-updated"></span>
+        </div>
+    </div>
+
+    <div class="stats-bar" id="stats-bar">
+        <div class="loading">Loading stats...</div>
+    </div>
+
+    <div class="main-layout">
+        <div class="queue-panel">
+            <div class="filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="PENDING">Pending</button>
+                <button class="filter-btn" data-filter="High" data-type="tier">High Risk</button>
+                <button class="filter-btn" data-filter="Medium" data-type="tier">Medium Risk</button>
+                <button class="filter-btn" data-filter="Low" data-type="tier">Low Risk</button>
+                <button class="filter-btn" data-filter="FAST_TRACKED">Fast-Tracked</button>
+                <button class="filter-btn" data-filter="DECLINED">Declined</button>
+                <button class="filter-btn" data-filter="REFERRED">Referred</button>
+            </div>
+            <div id="queue-list">
+                <div class="loading">Loading queue...</div>
+            </div>
+        </div>
+
+        <div class="detail-panel empty" id="detail-panel">
+            Select a submission to view details
+        </div>
+    </div>
+
+    <script>
+        let selectedId = null;
+        let currentFilter = { status: null, risk_tier: null };
+        let refreshTimer = null;
+
+        function esc(str) {
+            if (!str) return '';
+            const div = document.createElement('div');
+            div.textContent = String(str);
+            return div.innerHTML;
+        }
+
+        // --- Data Fetching ---
+
+        async function fetchStats() {
+            try {
+                const res = await fetch('/api/queue/stats');
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const stats = await res.json();
+                document.getElementById('stats-bar').innerHTML = `
+                    <div class="stat-card"><div class="stat-value">${esc(stats.total)}</div><div class="stat-label">Total Submissions</div></div>
+                    <div class="stat-card"><div class="stat-value">${esc(stats.pending)}</div><div class="stat-label">Pending Review</div></div>
+                    <div class="stat-card high"><div class="stat-value">${esc(stats.high_risk)}</div><div class="stat-label">High Risk</div></div>
+                    <div class="stat-card medium"><div class="stat-value">${esc(stats.medium_risk)}</div><div class="stat-label">Medium Risk</div></div>
+                    <div class="stat-card low"><div class="stat-value">${esc(stats.low_risk)}</div><div class="stat-label">Low Risk</div></div>
+                    <div class="stat-card"><div class="stat-value">${esc(stats.fast_tracked)}</div><div class="stat-label">Fast-Tracked</div></div>
+                    <div class="stat-card"><div class="stat-value">${esc(stats.declined)}</div><div class="stat-label">Declined</div></div>
+                    <div class="stat-card"><div class="stat-value">$${(parseFloat(stats.total_tiv) / 1000000).toFixed(0)}M</div><div class="stat-label">Total TIV</div></div>
+                `;
+                document.getElementById('last-updated').textContent = 'Updated: ' + new Date().toLocaleTimeString();
+            } catch (e) {
+                console.error('Failed to fetch stats:', e);
+                document.getElementById('stats-bar').innerHTML = '<div class="error-banner">Failed to load stats. Retrying...</div>';
+            }
+        }
+
+        async function fetchQueue() {
+            try {
+                let url = '/api/queue?sort_by=risk_score&sort_order=desc&limit=100';
+                if (currentFilter.status) url += `&status=${encodeURIComponent(currentFilter.status)}`;
+                if (currentFilter.risk_tier) url += `&risk_tier=${encodeURIComponent(currentFilter.risk_tier)}`;
+
+                const res = await fetch(url);
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const data = await res.json();
+                renderQueue(data.submissions);
+            } catch (e) {
+                console.error('Failed to fetch queue:', e);
+                document.getElementById('queue-list').innerHTML = '<div class="error-banner">Failed to load queue. Check connection.</div>';
+            }
+        }
+
+        async function fetchSubmission(id) {
+            const res = await fetch(`/api/submission/${encodeURIComponent(id)}`);
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            return await res.json();
+        }
+
+        // --- Rendering ---
+
+        function formatCurrency(val) {
+            if (!val) return '$0';
+            if (val >= 1000000) return `$${(val / 1000000).toFixed(1)}M`;
+            if (val >= 1000) return `$${(val / 1000).toFixed(0)}K`;
+            return `$${val.toFixed(0)}`;
+        }
+
+        function scoreColor(score) {
+            const s = parseFloat(score) || 0;
+            if (s >= 0.55) return 'high';
+            if (s >= 0.35) return 'medium';
+            return 'low';
+        }
+
+        function renderQueue(submissions) {
+            const list = document.getElementById('queue-list');
+            if (!submissions.length) {
+                list.innerHTML = '<div class="loading">No submissions match this filter.</div>';
+                return;
+            }
+            list.innerHTML = submissions.map(s => `
+                <div class="submission-row ${s.submission_id === selectedId ? 'selected' : ''} status-${esc(s.status)}"
+                     onclick="selectSubmission('${esc(s.submission_id)}')">
+                    <div class="sub-id">${esc(s.submission_id)}</div>
+                    <div class="sub-info">
+                        <div class="sub-name">${esc(s.applicant_name)}</div>
+                        <div class="sub-location">${esc(s.city)}, ${esc(s.state)} ${esc(s.zip_code)}</div>
+                    </div>
+                    <div>
+                        <span class="score-bar"><span class="score-fill ${scoreColor(s.risk_score)}"
+                            style="width:${(parseFloat(s.risk_score) * 100)}%"></span></span>
+                        <span class="score-text">${parseFloat(s.risk_score).toFixed(3)}</span>
+                    </div>
+                    <div><span class="risk-badge ${esc(s.risk_tier)}">${esc(s.risk_tier)}</span></div>
+                    <div class="sub-tiv">${formatCurrency(parseFloat(s.tiv))}</div>
+                    <div><span class="status-badge ${esc(s.status)}">${esc(s.status).replace('_', ' ')}</span></div>
+                </div>
+            `).join('');
+        }
+
+        function riskBar(label, value) {
+            const v = parseFloat(value) || 0;
+            const pct = Math.min(v * 100, 100);
+            const color = v >= 0.55 ? 'var(--danger)' : v >= 0.35 ? 'var(--warning)' : 'var(--success)';
+            return `<div class="score-item">
+                <div class="score-item-label">${esc(label)}</div>
+                <div style="display:flex;align-items:center;gap:8px;">
+                    <div class="score-item-value" style="color:${color};min-width:42px;">${v.toFixed(3)}</div>
+                    <div style="flex:1;height:6px;background:#ecf0f1;border-radius:3px;overflow:hidden;">
+                        <div style="width:${pct}%;height:100%;background:${color};border-radius:3px;"></div>
+                    </div>
+                </div>
+            </div>`;
+        }
+
+        function renderDetail(data) {
+            const s = data.submission;
+            const scores = data.risk_scores || {};
+            const notes = data.notes || [];
+            const panel = document.getElementById('detail-panel');
+            const isPending = s.status === 'PENDING';
+
+            const riskItems = (s.risk_logic_summary || '').split('; ').filter(Boolean);
+
+            panel.className = 'detail-panel';
+            panel.innerHTML = `
+                <div class="detail-header">
+                    <h2>${esc(s.applicant_name)}</h2>
+                    <div style="font-size:13px; color:var(--text-light);">${esc(s.submission_id)} | ${esc(s.broker_name) || 'N/A'}</div>
+                    <div style="margin-top:8px;">
+                        <span class="risk-badge ${esc(s.risk_tier)}" style="font-size:13px; padding:4px 12px;">${esc(s.risk_tier)} Risk</span>
+                        <span class="status-badge ${esc(s.status)}" style="margin-left:8px; font-size:13px; padding:4px 12px;">${esc(s.status).replace('_',' ')}</span>
+                    </div>
+                </div>
+
+                <div class="detail-section">
+                    <h3>AI Recommendation: ${esc(s.ai_recommendation).replace('_', ' ')}</h3>
+                    <div class="risk-summary">
+                        ${riskItems.map(r => `<div>&#x2022; ${esc(r)}</div>`).join('')}
+                        ${riskItems.length === 0 ? '<div>No significant risk factors identified. Suitable for fast-track processing.</div>' : ''}
+                    </div>
+                </div>
+
+                <div class="detail-section">
+                    <h3>Risk Score Breakdown</h3>
+                    <div class="score-grid">
+                        ${riskBar('Overall', s.risk_score)}
+                        ${riskBar('Loss History', scores.loss_history_score)}
+                        ${riskBar('Geographic', scores.geographic_risk_score)}
+                        ${riskBar('Building Age', scores.building_age_score)}
+                        ${riskBar('Safety Gap', scores.safety_score)}
+                        ${riskBar('Inspection', scores.inspection_score)}
+                    </div>
+                </div>
+
+                <div class="detail-section">
+                    <h3>Property Details</h3>
+                    <div class="detail-row"><span class="detail-row-label">Location</span><span class="detail-row-value">${esc(s.city)}, ${esc(s.state)} ${esc(s.zip_code)}</span></div>
+                    <div class="detail-row"><span class="detail-row-label">Coverage</span><span class="detail-row-value">${esc(s.coverage_type)}</span></div>
+                    <div class="detail-row"><span class="detail-row-label">TIV</span><span class="detail-row-value">${formatCurrency(parseFloat(s.tiv))}</span></div>
+                    <div class="detail-row"><span class="detail-row-label">Deductible</span><span class="detail-row-value">${formatCurrency(parseFloat(s.deductible))}</span></div>
+                    <div class="detail-row"><span class="detail-row-label">Claims (5yr)</span><span class="detail-row-value">${esc(scores.claim_count || 0)}</span></div>
+                    <div class="detail-row"><span class="detail-row-label">Total Incurred</span><span class="detail-row-value">${formatCurrency(parseFloat(scores.total_incurred) || 0)}</span></div>
+                    <div class="detail-row"><span class="detail-row-label">Severe Claims</span><span class="detail-row-value">${esc(scores.severe_claim_count || 0)}</span></div>
+                    <div class="detail-row"><span class="detail-row-label">Max Single Claim</span><span class="detail-row-value">${formatCurrency(parseFloat(scores.max_single_claim) || 0)}</span></div>
+                </div>
+
+                <div class="detail-section">
+                    <h3>Triage Actions</h3>
+                    <div class="action-buttons">
+                        <button class="action-btn fast-track" id="btn-fast-track" onclick="triageAction('${esc(s.submission_id)}', 'FAST_TRACK')" ${!isPending ? 'disabled' : ''}>Fast-Track</button>
+                        <button class="action-btn refer" id="btn-refer" onclick="triageAction('${esc(s.submission_id)}', 'REFER')" ${!isPending ? 'disabled' : ''}>Refer</button>
+                        <button class="action-btn decline" id="btn-decline" onclick="triageAction('${esc(s.submission_id)}', 'DECLINE')" ${!isPending ? 'disabled' : ''}>Decline</button>
+                    </div>
+                    <textarea class="note-input" id="note-input" placeholder="Add underwriter notes..."></textarea>
+                    <button class="action-btn" style="width:100%; background:var(--primary); color:white;"
+                            onclick="addNote('${esc(s.submission_id)}')">Add Note</button>
+                </div>
+
+                <div class="detail-section">
+                    <h3>Activity Log (${notes.length})</h3>
+                    ${notes.map(n => `
+                        <div class="note-item">
+                            <div class="note-meta">
+                                ${esc(n.underwriter_id)} | ${new Date(n.created_at).toLocaleString()}
+                                ${n.action ? `<span class="note-action-badge ${esc(n.action)}">${esc(n.action)}</span>` : ''}
+                            </div>
+                            <div>${esc(n.note_text)}</div>
+                        </div>
+                    `).join('')}
+                    ${notes.length === 0 ? '<div style="color:var(--text-light); font-size:13px;">No activity yet.</div>' : ''}
+                </div>
+            `;
+        }
+
+        // --- Actions ---
+
+        async function selectSubmission(id) {
+            selectedId = id;
+            document.querySelectorAll('.submission-row').forEach(r =>
+                r.classList.toggle('selected', r.querySelector('.sub-id').textContent === id));
+
+            const panel = document.getElementById('detail-panel');
+            panel.innerHTML = '<div class="loading">Loading...</div>';
+            panel.className = 'detail-panel';
+
+            try {
+                const data = await fetchSubmission(id);
+                renderDetail(data);
+            } catch (e) {
+                panel.innerHTML = '<div class="error-banner">Failed to load submission details.</div>';
+            }
+        }
+
+        async function triageAction(id, action) {
+            const noteEl = document.getElementById('note-input');
+            const noteText = noteEl ? noteEl.value.trim() : '';
+
+            if (action === 'DECLINE' && !noteText) {
+                alert('Please add a note explaining the decline reason.');
+                return;
+            }
+
+            const labels = { FAST_TRACK: 'Fast-Track', REFER: 'Refer to Senior UW', DECLINE: 'Decline' };
+            if (!confirm(`Are you sure you want to ${labels[action] || action} this submission?`)) return;
+
+            // Disable buttons during processing
+            document.querySelectorAll('.action-btn').forEach(b => b.classList.add('loading-btn'));
+
+            try {
+                const res = await fetch('/api/triage', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        submission_id: id,
+                        action: action,
+                        note_text: noteText || null
+                    })
+                });
+
+                if (res.ok) {
+                    await Promise.all([fetchStats(), fetchQueue()]);
+                    await selectSubmission(id);
+                } else {
+                    const err = await res.json();
+                    alert(`Error: ${err.detail}`);
+                }
+            } catch (e) {
+                alert('Network error. Please try again.');
+            } finally {
+                document.querySelectorAll('.action-btn').forEach(b => b.classList.remove('loading-btn'));
+            }
+        }
+
+        async function addNote(id) {
+            const noteEl = document.getElementById('note-input');
+            const noteText = noteEl ? noteEl.value.trim() : '';
+            if (!noteText) { alert('Please enter a note.'); return; }
+
+            try {
+                const res = await fetch('/api/note', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ submission_id: id, note_text: noteText })
+                });
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                await selectSubmission(id);
+            } catch (e) {
+                alert('Failed to add note. Please try again.');
+            }
+        }
+
+        // --- Filters ---
+
+        document.querySelectorAll('.filter-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.dataset.filter;
+                const type = btn.dataset.type;
+
+                currentFilter = { status: null, risk_tier: null };
+                if (filter !== 'all') {
+                    if (type === 'tier') currentFilter.risk_tier = filter;
+                    else currentFilter.status = filter;
+                }
+
+                fetchQueue();
+            });
+        });
+
+        // --- Init & Auto-Refresh ---
+
+        async function init() {
+            await Promise.all([fetchStats(), fetchQueue()]);
+            // Auto-refresh stats and queue every 30 seconds
+            refreshTimer = setInterval(() => {
+                fetchStats();
+                fetchQueue();
+            }, 30000);
+        }
+
+        init();
+    </script>
+</body>
+</html>

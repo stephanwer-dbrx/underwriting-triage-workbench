@@ -1,0 +1,51 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0006
+Date Received: 2026-01-20
+Broker: Patriot National (Andrew Moore)
+Broker Email: andrew.moore@patriotnational.com
+
+APPLICANT INFORMATION:
+Insured Name: Bayfront Development Co (Galveston)
+DBA: None
+FEIN: 53-4415796
+Contact: Sarah Jones
+Phone: (849) 470-9280
+
+PROPERTY DETAILS:
+Address: 8766 Oak Ave, Galveston, TX 77550
+Construction Type: Reinforced Concrete
+Year Built: 1993
+Square Footage: 71,328 sq ft
+Number of Stories: 5
+Occupancy Type: Office
+Roof Type: Built-Up
+Roof Age: 21 years
+Parking Spaces: 226
+
+COVERAGE REQUESTED:
+Coverage Type: Professional Liability
+Total Insured Value (TIV): $8,246,286
+Requested Coverage Limit: $7,973,447
+Deductible: $250,000
+Effective Date: 2026-02-20
+Expiration Date: 2027-02-20
+
+SAFETY & LOSS PREVENTION:
+Equipment: Sprinkler System, Hurricane Shutters
+Last Inspection Date: 2024-12-26
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-07-28   Slip and Fall      $     11,589  Customer/visitor fall on stairs. Medical and legal costs $11
+2023-05-31   Wind/Hail          $     15,965  Severe storm damage to roof and exterior. Siding damaged. Re
+2022-04-30   Wind/Hail          $     51,413  Hurricane damage to roof and exterior. Windows broken. Repai
+
+Total Incurred Losses: $78,967 across 3 claim(s)
+
+ADDITIONAL NOTES:
+None
+
+--- END OF SUBMISSION ---

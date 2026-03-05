@@ -1,0 +1,50 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0004
+Date Received: 2026-03-02
+Broker: Acrisure (Christopher Wilson)
+Broker Email: christopher.wilson@acrisure.com
+
+APPLICANT INFORMATION:
+Insured Name: Sapphire Holdings Corp (Portland)
+DBA: None
+FEIN: 22-2626229
+Contact: Sarah Jones
+Phone: (641) 562-7939
+
+PROPERTY DETAILS:
+Address: 1204 Main St, Portland, OR 97201
+Construction Type: Reinforced Concrete
+Year Built: 1964
+Square Footage: 58,160 sq ft
+Number of Stories: 8
+Occupancy Type: Office
+Roof Type: Modified Bitumen
+Roof Age: 21 years
+Parking Spaces: 340
+
+COVERAGE REQUESTED:
+Coverage Type: Property
+Total Insured Value (TIV): $36,687,376
+Requested Coverage Limit: $27,137,415
+Deductible: $100,000
+Effective Date: 2026-03-31
+Expiration Date: 2027-03-31
+
+SAFETY & LOSS PREVENTION:
+Equipment: None reported
+Last Inspection Date: 2024-10-16
+Inspection Grade: C
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2025-06-28   Fire               $    155,367  Electrical panel fire resulting in partial damage to structu
+2021-04-14   Pipe Burst         $    146,711  Pipe Burst incident resulting in $146,711 in damages.
+
+Total Incurred Losses: $302,078 across 2 claim(s)
+
+ADDITIONAL NOTES:
+Building shares wall with adjacent restaurant - fire exposure concern.
+
+--- END OF SUBMISSION ---

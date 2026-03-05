@@ -1,0 +1,52 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0010
+Date Received: 2026-01-04
+Broker: Willis Towers Watson (Robert Williams)
+Broker Email: robert.williams@willistowerswatson.com
+
+APPLICANT INFORMATION:
+Insured Name: Emerald City Realty (New Orleans)
+DBA: New Orleans Hotel Center
+FEIN: 35-2275009
+Contact: David Park
+Phone: (907) 842-4978
+
+PROPERTY DETAILS:
+Address: 3671 River Rd, New Orleans, LA 70112
+Construction Type: Frame
+Year Built: 2002
+Square Footage: 32,024 sq ft
+Number of Stories: 12
+Occupancy Type: Manufacturing
+Roof Type: Modified Bitumen
+Roof Age: 20 years
+Parking Spaces: 422
+
+COVERAGE REQUESTED:
+Coverage Type: Property
+Total Insured Value (TIV): $11,490,137
+Requested Coverage Limit: $11,368,528
+Deductible: $5,000
+Effective Date: 2026-02-06
+Expiration Date: 2027-02-06
+
+SAFETY & LOSS PREVENTION:
+Equipment: Sprinkler System, Emergency Lighting, Fire Extinguishers, Flood Barriers
+Last Inspection Date: 2024-11-18
+Inspection Grade: A
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2025-10-11   Theft              $      6,679  Break-in resulting in loss of cash and valuables. Claimed am
+2023-11-03   Pipe Burst         $     94,451  Pipe Burst incident resulting in $94,451 in damages.
+2023-06-11   Wind/Hail          $    141,772  Hurricane damage to roof and exterior. Windows broken. Repai
+2022-03-11   Electrical         $     17,931  Electrical incident resulting in $17,931 in damages.
+
+Total Incurred Losses: $260,833 across 4 claim(s)
+
+ADDITIONAL NOTES:
+Property undergoing roof replacement - expected completion Q2 2026.
+
+--- END OF SUBMISSION ---

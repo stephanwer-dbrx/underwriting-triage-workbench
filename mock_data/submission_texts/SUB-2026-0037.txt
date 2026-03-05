@@ -1,0 +1,51 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0037
+Date Received: 2026-02-01
+Broker: Willis Towers Watson (Robert Williams)
+Broker Email: robert.williams@willistowerswatson.com
+
+APPLICANT INFORMATION:
+Insured Name: Coastal Holdings Inc (Charlotte)
+DBA: Charlotte Retail Center
+FEIN: 29-7375341
+Contact: Sarah Jones
+Phone: (849) 357-7383
+
+PROPERTY DETAILS:
+Address: 5929 Valley Rd, Charlotte, NC 28201
+Construction Type: Steel Frame
+Year Built: 2010
+Square Footage: 101,633 sq ft
+Number of Stories: 6
+Occupancy Type: Retail
+Roof Type: Built-Up
+Roof Age: 1 years
+Parking Spaces: 492
+
+COVERAGE REQUESTED:
+Coverage Type: BOP
+Total Insured Value (TIV): $6,250,834
+Requested Coverage Limit: $5,823,590
+Deductible: $25,000
+Effective Date: 2026-04-01
+Expiration Date: 2027-04-01
+
+SAFETY & LOSS PREVENTION:
+Equipment: Emergency Lighting, Smoke Detectors, Fire Alarm
+Last Inspection Date: 2025-07-20
+Inspection Grade: A
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2022-08-21   Vandalism          $     26,414  Vandalism incident resulting in $26,414 in damages.
+2022-01-19   Vandalism          $     30,415  Vandalism incident resulting in $30,415 in damages.
+2021-10-26   Fire               $    112,664  Electrical panel fire resulting in partial damage to structu
+
+Total Incurred Losses: $169,493 across 3 claim(s)
+
+ADDITIONAL NOTES:
+Property undergoing roof replacement - expected completion Q2 2026.
+
+--- END OF SUBMISSION ---

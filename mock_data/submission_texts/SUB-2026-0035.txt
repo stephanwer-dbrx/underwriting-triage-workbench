@@ -1,0 +1,52 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0035
+Date Received: 2026-01-29
+Broker: BroadStreet Partners (Matthew Johnson)
+Broker Email: matthew.johnson@broadstreetpartners.com
+
+APPLICANT INFORMATION:
+Insured Name: Sunrise Properties LLC (Austin)
+DBA: Austin Manufacturing Center
+FEIN: 47-3557039
+Contact: Jane Doe
+Phone: (537) 435-7223
+
+PROPERTY DETAILS:
+Address: 8247 River Rd, Austin, TX 73301
+Construction Type: Mixed
+Year Built: 2015
+Square Footage: 55,248 sq ft
+Number of Stories: 14
+Occupancy Type: Restaurant
+Roof Type: Tile
+Roof Age: 9 years
+Parking Spaces: 345
+
+COVERAGE REQUESTED:
+Coverage Type: Umbrella
+Total Insured Value (TIV): $25,377,586
+Requested Coverage Limit: $20,146,671
+Deductible: $5,000
+Effective Date: 2026-02-21
+Expiration Date: 2027-02-21
+
+SAFETY & LOSS PREVENTION:
+Equipment: Smoke Detectors, Backup Generator
+Last Inspection Date: 2024-02-14
+Inspection Grade: D
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2025-07-10   Wind/Hail          $     33,053  Severe storm damage to roof and exterior. Siding damaged. Re
+2025-04-15   Water Damage       $    113,106  Water intrusion from plumbing failure causing damage to floo
+2024-09-12   Vehicle Impact     $      2,030  Vehicle Impact incident resulting in $2,030 in damages.
+2023-08-02   Wind/Hail          $     97,320  Hurricane damage to roof and exterior. Siding damaged. Repai
+
+Total Incurred Losses: $245,509 across 4 claim(s)
+
+ADDITIONAL NOTES:
+Building shares wall with adjacent restaurant - fire exposure concern.
+
+--- END OF SUBMISSION ---

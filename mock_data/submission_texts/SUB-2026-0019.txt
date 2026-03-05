@@ -1,0 +1,51 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0019
+Date Received: 2026-02-20
+Broker: USI Insurance (Jennifer Lee)
+Broker Email: jennifer.lee@usiinsurance.com
+
+APPLICANT INFORMATION:
+Insured Name: Metro Commercial Group (Savannah)
+DBA: None
+FEIN: 48-4543918
+Contact: Jane Doe
+Phone: (982) 461-5742
+
+PROPERTY DETAILS:
+Address: 4575 Birch Way, Savannah, GA 31401
+Construction Type: Steel Frame
+Year Built: 1969
+Square Footage: 140,132 sq ft
+Number of Stories: 2
+Occupancy Type: Office
+Roof Type: Tile
+Roof Age: 24 years
+Parking Spaces: 230
+
+COVERAGE REQUESTED:
+Coverage Type: General Liability
+Total Insured Value (TIV): $45,270,508
+Requested Coverage Limit: $35,878,046
+Deductible: $10,000
+Effective Date: 2026-04-13
+Expiration Date: 2027-04-13
+
+SAFETY & LOSS PREVENTION:
+Equipment: Fire Extinguishers
+Last Inspection Date: 2024-06-05
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-03-20   Vandalism          $     47,497  Vandalism incident resulting in $47,497 in damages.
+2023-10-22   Flooding           $    461,917  Storm surge causing basement flooding. Total loss $461,917.
+2023-06-14   Fire               $    152,567  Kitchen fire resulting in significant damage to structure. T
+
+Total Incurred Losses: $661,981 across 3 claim(s)
+
+ADDITIONAL NOTES:
+Located within 1 mile of active wildfire zone per CAL FIRE maps.
+
+--- END OF SUBMISSION ---

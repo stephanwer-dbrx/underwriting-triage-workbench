@@ -1,0 +1,51 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0028
+Date Received: 2026-03-04
+Broker: Willis Towers Watson (Robert Williams)
+Broker Email: robert.williams@willistowerswatson.com
+
+APPLICANT INFORMATION:
+Insured Name: Emerald City Realty (Seattle)
+DBA: Seattle Manufacturing Center
+FEIN: 12-7180018
+Contact: Robert Kim
+Phone: (889) 312-7824
+
+PROPERTY DETAILS:
+Address: 8546 Maple Ln, Seattle, WA 98101
+Construction Type: Mixed
+Year Built: 1995
+Square Footage: 80,442 sq ft
+Number of Stories: 5
+Occupancy Type: Office
+Roof Type: Shingle
+Roof Age: 16 years
+Parking Spaces: 145
+
+COVERAGE REQUESTED:
+Coverage Type: Umbrella
+Total Insured Value (TIV): $40,344,187
+Requested Coverage Limit: $32,312,144
+Deductible: $100,000
+Effective Date: 2026-05-02
+Expiration Date: 2027-05-02
+
+SAFETY & LOSS PREVENTION:
+Equipment: Hurricane Shutters, Burglar Alarm, Sprinkler System, Smoke Detectors
+Last Inspection Date: 2024-07-29
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-11-15   Theft              $     27,894  Break-in resulting in loss of electronics. Claimed amount $2
+2024-09-18   Vehicle Impact     $     35,437  Vehicle Impact incident resulting in $35,437 in damages.
+2023-12-10   Pipe Burst         $    104,664  Pipe Burst incident resulting in $104,664 in damages.
+
+Total Incurred Losses: $167,995 across 3 claim(s)
+
+ADDITIONAL NOTES:
+Insured has been with current carrier for 15+ years; shopping due to premium increase.
+
+--- END OF SUBMISSION ---

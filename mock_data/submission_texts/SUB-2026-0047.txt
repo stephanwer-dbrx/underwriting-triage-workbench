@@ -1,0 +1,49 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0047
+Date Received: 2026-02-01
+Broker: Marsh McLennan (James Mitchell)
+Broker Email: james.mitchell@marshmclennan.com
+
+APPLICANT INFORMATION:
+Insured Name: Granite Peak Properties (Galveston)
+DBA: Galveston Office Center
+FEIN: 55-9047769
+Contact: David Park
+Phone: (696) 552-9231
+
+PROPERTY DETAILS:
+Address: 8273 Sunset Blvd, Galveston, TX 77550
+Construction Type: Steel Frame
+Year Built: 2016
+Square Footage: 37,975 sq ft
+Number of Stories: 7
+Occupancy Type: Manufacturing
+Roof Type: Single-Ply
+Roof Age: 1 years
+Parking Spaces: 173
+
+COVERAGE REQUESTED:
+Coverage Type: Workers Comp
+Total Insured Value (TIV): $28,634,372
+Requested Coverage Limit: $21,757,465
+Deductible: $100,000
+Effective Date: 2026-03-27
+Expiration Date: 2027-03-27
+
+SAFETY & LOSS PREVENTION:
+Equipment: Sprinkler System
+Last Inspection Date: 2025-02-18
+Inspection Grade: A
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2025-07-15   Vehicle Impact     $     35,696  Vehicle Impact incident resulting in $35,696 in damages.
+
+Total Incurred Losses: $35,696 across 1 claim(s)
+
+ADDITIONAL NOTES:
+Insured has been with current carrier for 15+ years; shopping due to premium increase.
+
+--- END OF SUBMISSION ---

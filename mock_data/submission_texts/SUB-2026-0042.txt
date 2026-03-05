@@ -1,0 +1,50 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0042
+Date Received: 2026-01-06
+Broker: USI Insurance (Jennifer Lee)
+Broker Email: jennifer.lee@usiinsurance.com
+
+APPLICANT INFORMATION:
+Insured Name: Trident Real Estate (Seattle)
+DBA: None
+FEIN: 30-8403549
+Contact: Maria Lopez
+Phone: (200) 638-4314
+
+PROPERTY DETAILS:
+Address: 8205 Spruce Ct, Seattle, WA 98101
+Construction Type: Wood Frame
+Year Built: 1991
+Square Footage: 129,228 sq ft
+Number of Stories: 15
+Occupancy Type: Warehouse
+Roof Type: Modified Bitumen
+Roof Age: 10 years
+Parking Spaces: 91
+
+COVERAGE REQUESTED:
+Coverage Type: Professional Liability
+Total Insured Value (TIV): $23,567,975
+Requested Coverage Limit: $22,819,606
+Deductible: $5,000
+Effective Date: 2026-01-26
+Expiration Date: 2027-01-26
+
+SAFETY & LOSS PREVENTION:
+Equipment: Fire Alarm, Emergency Lighting
+Last Inspection Date: 2025-03-21
+Inspection Grade: A
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2023-02-01   Pipe Burst         $     48,391  Pipe Burst incident resulting in $48,391 in damages.
+2021-09-29   Roof Collapse      $    143,589  Roof partial collapse due to snow load. Rebuild cost $143,58
+
+Total Incurred Losses: $191,980 across 2 claim(s)
+
+ADDITIONAL NOTES:
+Building shares wall with adjacent restaurant - fire exposure concern.
+
+--- END OF SUBMISSION ---

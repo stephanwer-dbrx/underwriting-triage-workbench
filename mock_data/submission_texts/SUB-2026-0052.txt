@@ -1,0 +1,53 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0052
+Date Received: 2026-02-11
+Broker: USI Insurance (Jennifer Lee)
+Broker Email: jennifer.lee@usiinsurance.com
+
+APPLICANT INFORMATION:
+Insured Name: Redwood Commercial LLC (Buffalo)
+DBA: None
+FEIN: 99-9767135
+Contact: Maria Lopez
+Phone: (315) 624-3451
+
+PROPERTY DETAILS:
+Address: 7233 Birch Way, Buffalo, NY 14201
+Construction Type: Masonry
+Year Built: 1988
+Square Footage: 19,566 sq ft
+Number of Stories: 10
+Occupancy Type: Data Center
+Roof Type: Shingle
+Roof Age: 25 years
+Parking Spaces: 491
+
+COVERAGE REQUESTED:
+Coverage Type: Property
+Total Insured Value (TIV): $6,340,312
+Requested Coverage Limit: $5,176,419
+Deductible: $50,000
+Effective Date: 2026-03-14
+Expiration Date: 2027-03-14
+
+SAFETY & LOSS PREVENTION:
+Equipment: None reported
+Last Inspection Date: 2024-05-05
+Inspection Grade: A
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2025-09-23   Vehicle Impact     $     46,625  Vehicle Impact incident resulting in $46,625 in damages.
+2025-05-29   Slip and Fall      $     36,103  Customer/visitor slip on wet floor. Medical and legal costs 
+2022-01-20   Vehicle Impact     $     14,853  Vehicle Impact incident resulting in $14,853 in damages.
+2021-10-05   Mold               $     35,359  Mold incident resulting in $35,359 in damages.
+2021-03-21   Vandalism          $     22,724  Vandalism incident resulting in $22,724 in damages.
+
+Total Incurred Losses: $155,664 across 5 claim(s)
+
+ADDITIONAL NOTES:
+Previous carrier non-renewed due to frequency of claims.
+
+--- END OF SUBMISSION ---

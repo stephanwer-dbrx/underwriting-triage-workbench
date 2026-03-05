@@ -1,0 +1,50 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0033
+Date Received: 2026-01-28
+Broker: Brown & Brown (Emily Davis)
+Broker Email: emily.davis@brownbrown.com
+
+APPLICANT INFORMATION:
+Insured Name: Atlantic Realty Trust (Austin)
+DBA: Austin Mixed-Use Center
+FEIN: 39-6350316
+Contact: David Park
+Phone: (812) 991-6253
+
+PROPERTY DETAILS:
+Address: 3476 Elm Dr, Austin, TX 73301
+Construction Type: Masonry
+Year Built: 1959
+Square Footage: 66,155 sq ft
+Number of Stories: 5
+Occupancy Type: Warehouse
+Roof Type: Modified Bitumen
+Roof Age: 17 years
+Parking Spaces: 123
+
+COVERAGE REQUESTED:
+Coverage Type: Commercial Auto
+Total Insured Value (TIV): $3,468,676
+Requested Coverage Limit: $2,846,671
+Deductible: $10,000
+Effective Date: 2026-02-14
+Expiration Date: 2027-02-14
+
+SAFETY & LOSS PREVENTION:
+Equipment: Smoke Detectors, Sprinkler System
+Last Inspection Date: 2024-05-11
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-07-06   Pipe Burst         $    116,988  Pipe Burst incident resulting in $116,988 in damages.
+2022-09-07   Vandalism          $     13,050  Vandalism incident resulting in $13,050 in damages.
+
+Total Incurred Losses: $130,038 across 2 claim(s)
+
+ADDITIONAL NOTES:
+Located within 1 mile of active wildfire zone per CAL FIRE maps.
+
+--- END OF SUBMISSION ---

@@ -1,0 +1,49 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0014
+Date Received: 2026-03-05
+Broker: Aon Risk Solutions (Sarah Chen)
+Broker Email: sarah.chen@aonrisksolutions.com
+
+APPLICANT INFORMATION:
+Insured Name: Bayfront Development Co (Miami)
+DBA: Miami Mixed-Use Center
+FEIN: 63-9094999
+Contact: Maria Lopez
+Phone: (449) 667-3369
+
+PROPERTY DETAILS:
+Address: 5191 Valley Rd, Miami, FL 33101
+Construction Type: Reinforced Concrete
+Year Built: 2007
+Square Footage: 122,965 sq ft
+Number of Stories: 4
+Occupancy Type: Data Center
+Roof Type: Shingle
+Roof Age: 5 years
+Parking Spaces: 452
+
+COVERAGE REQUESTED:
+Coverage Type: Property
+Total Insured Value (TIV): $8,383,019
+Requested Coverage Limit: $7,497,042
+Deductible: $10,000
+Effective Date: 2026-05-03
+Expiration Date: 2027-05-03
+
+SAFETY & LOSS PREVENTION:
+Equipment: Fire Extinguishers, Emergency Lighting
+Last Inspection Date: 2024-07-01
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2025-08-08   Water Damage       $     79,144  Water intrusion from roof leak causing damage to inventory. 
+
+Total Incurred Losses: $79,144 across 1 claim(s)
+
+ADDITIONAL NOTES:
+Applicant expanding operations; expects to add 2 additional locations next year.
+
+--- END OF SUBMISSION ---

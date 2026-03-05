@@ -1,0 +1,186 @@
+submission_id,applicant_name,claim_date,claim_type,incurred_amount,description,status
+SUB-2026-0002,Pacific Ventures Corp (Portland),2023-12-30,Lightning Strike,17043,"Lightning Strike incident resulting in $17,043 in damages.",Closed
+SUB-2026-0002,Pacific Ventures Corp (Portland),2023-02-18,Slip and Fall,30714,"Customer/visitor fall on stairs. Medical and legal costs $30,714.",Closed
+SUB-2026-0003,Pinnacle Real Estate (Houston),2025-12-05,Mold,21153,"Mold incident resulting in $21,153 in damages.",Closed
+SUB-2026-0003,Pinnacle Real Estate (Houston),2024-10-28,Flooding,418676,"Flash flood causing structural water damage. Total loss $418,676.",Closed
+SUB-2026-0003,Pinnacle Real Estate (Houston),2024-09-13,Vehicle Impact,37031,"Vehicle Impact incident resulting in $37,031 in damages.",Closed
+SUB-2026-0003,Pinnacle Real Estate (Houston),2024-07-09,Wind/Hail,115666,"Hurricane damage to roof and exterior. Siding damaged. Repair cost $115,666.",Closed
+SUB-2026-0003,Pinnacle Real Estate (Houston),2023-11-06,Fire,481402,"Electrical panel fire resulting in partial damage to structure. Total incurred $481,402.",Closed
+SUB-2026-0003,Pinnacle Real Estate (Houston),2023-06-17,Flooding,261708,"Storm surge causing basement flooding. Total loss $261,708.",Closed
+SUB-2026-0004,Sapphire Holdings Corp (Portland),2025-06-28,Fire,155367,"Electrical panel fire resulting in partial damage to structure. Total incurred $155,367.",Closed
+SUB-2026-0004,Sapphire Holdings Corp (Portland),2021-04-14,Pipe Burst,146711,"Pipe Burst incident resulting in $146,711 in damages.",Closed
+SUB-2026-0005,Summit Property Management (New Orleans),2024-10-14,Theft,27461,"Break-in resulting in loss of electronics. Claimed amount $27,461.",Closed
+SUB-2026-0005,Summit Property Management (New Orleans),2024-06-26,Roof Collapse,77418,"Roof partial collapse due to age deterioration. Rebuild cost $77,418.",Closed
+SUB-2026-0005,Summit Property Management (New Orleans),2022-06-19,Theft,44891,"Break-in resulting in loss of equipment. Claimed amount $44,891.",Open
+SUB-2026-0006,Bayfront Development Co (Galveston),2024-07-28,Slip and Fall,11589,"Customer/visitor fall on stairs. Medical and legal costs $11,589.",Closed
+SUB-2026-0006,Bayfront Development Co (Galveston),2023-05-31,Wind/Hail,15965,"Severe storm damage to roof and exterior. Siding damaged. Repair cost $15,965.",Closed
+SUB-2026-0006,Bayfront Development Co (Galveston),2022-04-30,Wind/Hail,51413,"Hurricane damage to roof and exterior. Windows broken. Repair cost $51,413.",Open
+SUB-2026-0007,Coastal Holdings Inc (San Diego),2022-12-09,Lightning Strike,21557,"Lightning Strike incident resulting in $21,557 in damages.",Closed
+SUB-2026-0008,Bayfront Development Co (Portland),2023-08-11,Vehicle Impact,29977,"Vehicle Impact incident resulting in $29,977 in damages.",Closed
+SUB-2026-0008,Bayfront Development Co (Portland),2023-04-29,Pipe Burst,55970,"Pipe Burst incident resulting in $55,970 in damages.",Open
+SUB-2026-0008,Bayfront Development Co (Portland),2021-07-11,Mold,16392,"Mold incident resulting in $16,392 in damages.",Open
+SUB-2026-0008,Bayfront Development Co (Portland),2021-04-13,Flooding,155651,"Flash flood causing structural water damage. Total loss $155,651.",Open
+SUB-2026-0009,Coastal Holdings Inc (Biloxi),2025-03-24,Vandalism,28460,"Vandalism incident resulting in $28,460 in damages.",Open
+SUB-2026-0009,Coastal Holdings Inc (Biloxi),2025-01-23,Wind/Hail,127523,"Hurricane damage to roof and exterior. Siding damaged. Repair cost $127,523.",Closed
+SUB-2026-0009,Coastal Holdings Inc (Biloxi),2022-12-18,Theft,43607,"Break-in resulting in loss of electronics. Claimed amount $43,607.",Closed
+SUB-2026-0009,Coastal Holdings Inc (Biloxi),2022-11-09,Flooding,269278,"Storm surge causing basement flooding. Total loss $269,278.",Closed
+SUB-2026-0009,Coastal Holdings Inc (Biloxi),2021-04-13,Slip and Fall,25844,"Customer/visitor trip on uneven surface. Medical and legal costs $25,844.",Closed
+SUB-2026-0010,Emerald City Realty (New Orleans),2025-10-11,Theft,6679,"Break-in resulting in loss of cash and valuables. Claimed amount $6,679.",Open
+SUB-2026-0010,Emerald City Realty (New Orleans),2023-11-03,Pipe Burst,94451,"Pipe Burst incident resulting in $94,451 in damages.",Closed
+SUB-2026-0010,Emerald City Realty (New Orleans),2023-06-11,Wind/Hail,141772,"Hurricane damage to roof and exterior. Windows broken. Repair cost $141,772.",Closed
+SUB-2026-0010,Emerald City Realty (New Orleans),2022-03-11,Electrical,17931,"Electrical incident resulting in $17,931 in damages.",Closed
+SUB-2026-0011,Granite Peak Properties (Fort Lauderdale),2024-11-29,Wind/Hail,133680,"Hurricane damage to roof and exterior. Windows broken. Repair cost $133,680.",Open
+SUB-2026-0011,Granite Peak Properties (Fort Lauderdale),2021-08-22,Fire,235086,"Electrical panel fire resulting in extensive damage to structure. Total incurred $235,086.",Closed
+SUB-2026-0011,Granite Peak Properties (Fort Lauderdale),2021-07-25,Theft,20414,"Break-in resulting in loss of inventory. Claimed amount $20,414.",Closed
+SUB-2026-0012,Summit Property Management (Boston),2024-12-18,Slip and Fall,47070,"Customer/visitor trip on uneven surface. Medical and legal costs $47,070.",Closed
+SUB-2026-0012,Summit Property Management (Boston),2022-06-29,Wind/Hail,23719,"Severe storm damage to roof and exterior. Windows broken. Repair cost $23,719.",Open
+SUB-2026-0013,Emerald City Realty (Mobile),2024-10-04,Fire,474699,"Kitchen fire resulting in significant damage to structure. Total incurred $474,699.",Closed
+SUB-2026-0013,Emerald City Realty (Mobile),2024-07-04,Vehicle Impact,4382,"Vehicle Impact incident resulting in $4,382 in damages.",Closed
+SUB-2026-0013,Emerald City Realty (Mobile),2022-10-25,Fire,430037,"Kitchen fire resulting in extensive damage to structure. Total incurred $430,037.",Open
+SUB-2026-0014,Bayfront Development Co (Miami),2025-08-08,Water Damage,79144,"Water intrusion from roof leak causing damage to inventory. Remediation cost $79,144.",Open
+SUB-2026-0015,Atlantic Realty Trust (Pensacola),2025-06-19,Water Damage,81904,"Water intrusion from plumbing failure causing damage to inventory. Remediation cost $81,904.",Closed
+SUB-2026-0015,Atlantic Realty Trust (Pensacola),2024-08-23,Fire,471570,"Kitchen fire resulting in extensive damage to structure. Total incurred $471,570.",Closed
+SUB-2026-0015,Atlantic Realty Trust (Pensacola),2023-10-17,Roof Collapse,100034,"Roof partial collapse due to snow load. Rebuild cost $100,034.",Open
+SUB-2026-0015,Atlantic Realty Trust (Pensacola),2022-12-09,Roof Collapse,181842,"Roof partial collapse due to snow load. Rebuild cost $181,842.",Open
+SUB-2026-0015,Atlantic Realty Trust (Pensacola),2022-04-11,Lightning Strike,6923,"Lightning Strike incident resulting in $6,923 in damages.",Closed
+SUB-2026-0016,Sapphire Holdings Corp (Phoenix),2025-09-04,Vehicle Impact,41347,"Vehicle Impact incident resulting in $41,347 in damages.",Closed
+SUB-2026-0016,Sapphire Holdings Corp (Phoenix),2025-07-06,Fire,270540,"Kitchen fire resulting in partial damage to structure. Total incurred $270,540.",Closed
+SUB-2026-0016,Sapphire Holdings Corp (Phoenix),2024-06-03,Theft,43444,"Break-in resulting in loss of cash and valuables. Claimed amount $43,444.",Open
+SUB-2026-0016,Sapphire Holdings Corp (Phoenix),2024-01-04,Fire,263438,"Kitchen fire resulting in extensive damage to structure. Total incurred $263,438.",Closed
+SUB-2026-0016,Sapphire Holdings Corp (Phoenix),2021-08-26,Fire,148102,"Electrical panel fire resulting in significant damage to structure. Total incurred $148,102.",Closed
+SUB-2026-0016,Sapphire Holdings Corp (Phoenix),2021-07-04,Slip and Fall,22411,"Customer/visitor slip on wet floor. Medical and legal costs $22,411.",Closed
+SUB-2026-0017,Ironwood Capital Partners (Charleston),2025-08-22,Vehicle Impact,27131,"Vehicle Impact incident resulting in $27,131 in damages.",Closed
+SUB-2026-0017,Ironwood Capital Partners (Charleston),2025-06-24,Wind/Hail,33816,"Severe storm damage to roof and exterior. Shingles torn off. Repair cost $33,816.",Open
+SUB-2026-0017,Ironwood Capital Partners (Charleston),2023-12-14,Fire,415943,"Kitchen fire resulting in extensive damage to structure. Total incurred $415,943.",Closed
+SUB-2026-0017,Ironwood Capital Partners (Charleston),2023-11-02,Roof Collapse,250548,"Roof structural failure due to age deterioration. Rebuild cost $250,548.",Closed
+SUB-2026-0017,Ironwood Capital Partners (Charleston),2023-07-28,Pipe Burst,13165,"Pipe Burst incident resulting in $13,165 in damages.",Closed
+SUB-2026-0017,Ironwood Capital Partners (Charleston),2022-10-22,Roof Collapse,102769,"Roof partial collapse due to age deterioration. Rebuild cost $102,769.",Open
+SUB-2026-0017,Ironwood Capital Partners (Charleston),2021-07-06,Fire,73879,"Kitchen fire resulting in extensive damage to contents. Total incurred $73,879.",Open
+SUB-2026-0018,Granite Peak Properties (Tucson),2025-11-17,Wind/Hail,110063,"Hurricane damage to roof and exterior. Shingles torn off. Repair cost $110,063.",Closed
+SUB-2026-0018,Granite Peak Properties (Tucson),2025-01-17,Electrical,38197,"Electrical incident resulting in $38,197 in damages.",Open
+SUB-2026-0019,Metro Commercial Group (Savannah),2024-03-20,Vandalism,47497,"Vandalism incident resulting in $47,497 in damages.",Closed
+SUB-2026-0019,Metro Commercial Group (Savannah),2023-10-22,Flooding,461917,"Storm surge causing basement flooding. Total loss $461,917.",Open
+SUB-2026-0019,Metro Commercial Group (Savannah),2023-06-14,Fire,152567,"Kitchen fire resulting in significant damage to structure. Total incurred $152,567.",Closed
+SUB-2026-0020,Golden Gate Ventures (Denver),2025-06-19,Slip and Fall,39759,"Customer/visitor trip on uneven surface. Medical and legal costs $39,759.",Closed
+SUB-2026-0020,Golden Gate Ventures (Denver),2024-06-13,Roof Collapse,290849,"Roof structural failure due to snow load. Rebuild cost $290,849.",Closed
+SUB-2026-0020,Golden Gate Ventures (Denver),2023-07-12,Fire,450180,"Kitchen fire resulting in partial damage to structure. Total incurred $450,180.",Closed
+SUB-2026-0020,Golden Gate Ventures (Denver),2023-01-16,Electrical,19539,"Electrical incident resulting in $19,539 in damages.",Open
+SUB-2026-0020,Golden Gate Ventures (Denver),2022-08-05,Slip and Fall,48430,"Customer/visitor trip on uneven surface. Medical and legal costs $48,430.",Open
+SUB-2026-0020,Golden Gate Ventures (Denver),2021-09-22,Roof Collapse,396633,"Roof structural failure due to storm damage. Rebuild cost $396,633.",Closed
+SUB-2026-0022,Emerald City Realty (Honolulu),2023-10-26,Electrical,16451,"Electrical incident resulting in $16,451 in damages.",Closed
+SUB-2026-0022,Emerald City Realty (Honolulu),2022-08-11,Vehicle Impact,46617,"Vehicle Impact incident resulting in $46,617 in damages.",Open
+SUB-2026-0022,Emerald City Realty (Honolulu),2021-08-16,Mold,19881,"Mold incident resulting in $19,881 in damages.",Closed
+SUB-2026-0022,Emerald City Realty (Honolulu),2021-06-21,Mold,11506,"Mold incident resulting in $11,506 in damages.",Open
+SUB-2026-0024,Trident Real Estate (Wilmington),2025-06-29,Fire,406200,"Kitchen fire resulting in partial damage to structure. Total incurred $406,200.",Closed
+SUB-2026-0024,Trident Real Estate (Wilmington),2022-09-20,Vehicle Impact,40493,"Vehicle Impact incident resulting in $40,493 in damages.",Open
+SUB-2026-0024,Trident Real Estate (Wilmington),2022-07-17,Pipe Burst,20036,"Pipe Burst incident resulting in $20,036 in damages.",Open
+SUB-2026-0024,Trident Real Estate (Wilmington),2022-07-14,Fire,444085,"Kitchen fire resulting in significant damage to structure. Total incurred $444,085.",Closed
+SUB-2026-0025,Trident Real Estate (Springfield),2022-03-16,Roof Collapse,174724,"Roof partial collapse due to snow load. Rebuild cost $174,724.",Closed
+SUB-2026-0026,Heritage Buildings LLC (Wilmington),2023-07-11,Vehicle Impact,45571,"Vehicle Impact incident resulting in $45,571 in damages.",Closed
+SUB-2026-0027,Bayfront Development Co (Seattle),2025-02-12,Electrical,27130,"Electrical incident resulting in $27,130 in damages.",Closed
+SUB-2026-0027,Bayfront Development Co (Seattle),2024-02-17,Electrical,10454,"Electrical incident resulting in $10,454 in damages.",Open
+SUB-2026-0027,Bayfront Development Co (Seattle),2023-10-19,Slip and Fall,33595,"Customer/visitor slip on wet floor. Medical and legal costs $33,595.",Open
+SUB-2026-0027,Bayfront Development Co (Seattle),2023-01-13,Flooding,176310,"Flash flood causing ground floor inundation. Total loss $176,310.",Closed
+SUB-2026-0027,Bayfront Development Co (Seattle),2022-09-02,Vehicle Impact,5782,"Vehicle Impact incident resulting in $5,782 in damages.",Closed
+SUB-2026-0027,Bayfront Development Co (Seattle),2022-08-09,Flooding,29287,"Storm surge causing ground floor inundation. Total loss $29,287.",Closed
+SUB-2026-0027,Bayfront Development Co (Seattle),2021-07-18,Water Damage,81077,"Water intrusion from roof leak causing damage to inventory. Remediation cost $81,077.",Open
+SUB-2026-0027,Bayfront Development Co (Seattle),2021-04-04,Pipe Burst,74377,"Pipe Burst incident resulting in $74,377 in damages.",Open
+SUB-2026-0028,Emerald City Realty (Seattle),2024-11-15,Theft,27894,"Break-in resulting in loss of electronics. Claimed amount $27,894.",Closed
+SUB-2026-0028,Emerald City Realty (Seattle),2024-09-18,Vehicle Impact,35437,"Vehicle Impact incident resulting in $35,437 in damages.",Closed
+SUB-2026-0028,Emerald City Realty (Seattle),2023-12-10,Pipe Burst,104664,"Pipe Burst incident resulting in $104,664 in damages.",Open
+SUB-2026-0029,Sapphire Holdings Corp (Springfield),2022-02-18,Flooding,167151,"Storm surge causing structural water damage. Total loss $167,151.",Closed
+SUB-2026-0030,Sapphire Holdings Corp (Portland),2025-03-14,Slip and Fall,3455,"Customer/visitor fall on stairs. Medical and legal costs $3,455.",Open
+SUB-2026-0030,Sapphire Holdings Corp (Portland),2022-07-13,Theft,8382,"Break-in resulting in loss of electronics. Claimed amount $8,382.",Closed
+SUB-2026-0030,Sapphire Holdings Corp (Portland),2021-12-26,Roof Collapse,473867,"Roof structural failure due to snow load. Rebuild cost $473,867.",Open
+SUB-2026-0031,Sterling Asset Group (New Orleans),2023-12-18,Lightning Strike,24709,"Lightning Strike incident resulting in $24,709 in damages.",Open
+SUB-2026-0031,Sterling Asset Group (New Orleans),2023-09-07,Wind/Hail,124269,"Hurricane damage to roof and exterior. Windows broken. Repair cost $124,269.",Open
+SUB-2026-0032,Trident Real Estate (Mobile),2024-08-31,Electrical,8774,"Electrical incident resulting in $8,774 in damages.",Open
+SUB-2026-0032,Trident Real Estate (Mobile),2023-12-26,Vandalism,16051,"Vandalism incident resulting in $16,051 in damages.",Closed
+SUB-2026-0032,Trident Real Estate (Mobile),2022-08-11,Vandalism,12795,"Vandalism incident resulting in $12,795 in damages.",Closed
+SUB-2026-0033,Atlantic Realty Trust (Austin),2024-07-06,Pipe Burst,116988,"Pipe Burst incident resulting in $116,988 in damages.",Closed
+SUB-2026-0033,Atlantic Realty Trust (Austin),2022-09-07,Vandalism,13050,"Vandalism incident resulting in $13,050 in damages.",Open
+SUB-2026-0034,Pinnacle Real Estate (Charlotte),2024-11-25,Roof Collapse,393977,"Roof structural failure due to age deterioration. Rebuild cost $393,977.",Closed
+SUB-2026-0035,Sunrise Properties LLC (Austin),2025-07-10,Wind/Hail,33053,"Severe storm damage to roof and exterior. Siding damaged. Repair cost $33,053.",Closed
+SUB-2026-0035,Sunrise Properties LLC (Austin),2025-04-15,Water Damage,113106,"Water intrusion from plumbing failure causing damage to flooring. Remediation cost $113,106.",Open
+SUB-2026-0035,Sunrise Properties LLC (Austin),2024-09-12,Vehicle Impact,2030,"Vehicle Impact incident resulting in $2,030 in damages.",Open
+SUB-2026-0035,Sunrise Properties LLC (Austin),2023-08-02,Wind/Hail,97320,"Hurricane damage to roof and exterior. Siding damaged. Repair cost $97,320.",Closed
+SUB-2026-0036,Sunrise Properties LLC (Springfield),2024-02-29,Theft,38138,"Break-in resulting in loss of cash and valuables. Claimed amount $38,138.",Closed
+SUB-2026-0036,Sunrise Properties LLC (Springfield),2024-01-18,Roof Collapse,370038,"Roof structural failure due to age deterioration. Rebuild cost $370,038.",Closed
+SUB-2026-0036,Sunrise Properties LLC (Springfield),2023-10-23,Lightning Strike,23666,"Lightning Strike incident resulting in $23,666 in damages.",Open
+SUB-2026-0037,Coastal Holdings Inc (Charlotte),2022-08-21,Vandalism,26414,"Vandalism incident resulting in $26,414 in damages.",Open
+SUB-2026-0037,Coastal Holdings Inc (Charlotte),2022-01-19,Vandalism,30415,"Vandalism incident resulting in $30,415 in damages.",Closed
+SUB-2026-0037,Coastal Holdings Inc (Charlotte),2021-10-26,Fire,112664,"Electrical panel fire resulting in partial damage to structure. Total incurred $112,664.",Closed
+SUB-2026-0038,Ironwood Capital Partners (Tucson),2024-10-10,Vehicle Impact,10121,"Vehicle Impact incident resulting in $10,121 in damages.",Open
+SUB-2026-0038,Ironwood Capital Partners (Tucson),2024-04-27,Flooding,119333,"Flash flood causing structural water damage. Total loss $119,333.",Open
+SUB-2026-0039,Golden Gate Ventures (Wilmington),2024-06-12,Roof Collapse,69434,"Roof partial collapse due to age deterioration. Rebuild cost $69,434.",Open
+SUB-2026-0039,Golden Gate Ventures (Wilmington),2024-05-06,Wind/Hail,105587,"Hurricane damage to roof and exterior. Siding damaged. Repair cost $105,587.",Closed
+SUB-2026-0039,Golden Gate Ventures (Wilmington),2023-12-17,Pipe Burst,87157,"Pipe Burst incident resulting in $87,157 in damages.",Closed
+SUB-2026-0039,Golden Gate Ventures (Wilmington),2023-08-07,Mold,45535,"Mold incident resulting in $45,535 in damages.",Closed
+SUB-2026-0039,Golden Gate Ventures (Wilmington),2023-08-05,Theft,27545,"Break-in resulting in loss of electronics. Claimed amount $27,545.",Open
+SUB-2026-0039,Golden Gate Ventures (Wilmington),2023-03-08,Water Damage,61307,"Water intrusion from plumbing failure causing damage to interior walls. Remediation cost $61,307.",Open
+SUB-2026-0039,Golden Gate Ventures (Wilmington),2022-12-15,Slip and Fall,23483,"Customer/visitor trip on uneven surface. Medical and legal costs $23,483.",Closed
+SUB-2026-0039,Golden Gate Ventures (Wilmington),2022-09-07,Water Damage,35168,"Water intrusion from plumbing failure causing damage to electrical systems. Remediation cost $35,168.",Open
+SUB-2026-0040,Sapphire Holdings Corp (Jacksonville),2022-09-02,Water Damage,122894,"Water intrusion from plumbing failure causing damage to interior walls. Remediation cost $122,894.",Open
+SUB-2026-0040,Sapphire Holdings Corp (Jacksonville),2022-07-03,Mold,36593,"Mold incident resulting in $36,593 in damages.",Closed
+SUB-2026-0041,Emerald City Realty (Sacramento),2024-03-28,Pipe Burst,75442,"Pipe Burst incident resulting in $75,442 in damages.",Open
+SUB-2026-0041,Emerald City Realty (Sacramento),2023-09-27,Electrical,39139,"Electrical incident resulting in $39,139 in damages.",Open
+SUB-2026-0042,Trident Real Estate (Seattle),2023-02-01,Pipe Burst,48391,"Pipe Burst incident resulting in $48,391 in damages.",Closed
+SUB-2026-0042,Trident Real Estate (Seattle),2021-09-29,Roof Collapse,143589,"Roof partial collapse due to snow load. Rebuild cost $143,589.",Closed
+SUB-2026-0043,Redwood Commercial LLC (Austin),2025-05-15,Lightning Strike,2757,"Lightning Strike incident resulting in $2,757 in damages.",Closed
+SUB-2026-0043,Redwood Commercial LLC (Austin),2025-03-22,Fire,334106,"Kitchen fire resulting in significant damage to structure. Total incurred $334,106.",Closed
+SUB-2026-0043,Redwood Commercial LLC (Austin),2024-01-24,Pipe Burst,50290,"Pipe Burst incident resulting in $50,290 in damages.",Closed
+SUB-2026-0043,Redwood Commercial LLC (Austin),2023-10-11,Vandalism,8388,"Vandalism incident resulting in $8,388 in damages.",Closed
+SUB-2026-0044,Granite Peak Properties (Charleston),2025-10-26,Roof Collapse,112493,"Roof partial collapse due to snow load. Rebuild cost $112,493.",Closed
+SUB-2026-0044,Granite Peak Properties (Charleston),2025-04-29,Water Damage,92821,"Water intrusion from roof leak causing damage to electrical systems. Remediation cost $92,821.",Open
+SUB-2026-0044,Granite Peak Properties (Charleston),2024-12-07,Water Damage,47947,"Water intrusion from plumbing failure causing damage to electrical systems. Remediation cost $47,947.",Closed
+SUB-2026-0044,Granite Peak Properties (Charleston),2022-05-16,Water Damage,128670,"Water intrusion from plumbing failure causing damage to flooring. Remediation cost $128,670.",Closed
+SUB-2026-0045,Trident Real Estate (Atlanta),2024-12-06,Electrical,31045,"Electrical incident resulting in $31,045 in damages.",Closed
+SUB-2026-0045,Trident Real Estate (Atlanta),2021-11-05,Water Damage,112488,"Water intrusion from plumbing failure causing damage to electrical systems. Remediation cost $112,488.",Closed
+SUB-2026-0045,Trident Real Estate (Atlanta),2021-08-01,Theft,35721,"Break-in resulting in loss of equipment. Claimed amount $35,721.",Open
+SUB-2026-0046,Emerald City Realty (Seattle),2025-08-20,Lightning Strike,46670,"Lightning Strike incident resulting in $46,670 in damages.",Closed
+SUB-2026-0046,Emerald City Realty (Seattle),2024-10-18,Slip and Fall,18050,"Customer/visitor slip on wet floor. Medical and legal costs $18,050.",Closed
+SUB-2026-0046,Emerald City Realty (Seattle),2023-10-14,Water Damage,105330,"Water intrusion from roof leak causing damage to flooring. Remediation cost $105,330.",Closed
+SUB-2026-0046,Emerald City Realty (Seattle),2022-02-09,Pipe Burst,121242,"Pipe Burst incident resulting in $121,242 in damages.",Open
+SUB-2026-0046,Emerald City Realty (Seattle),2021-05-07,Mold,15567,"Mold incident resulting in $15,567 in damages.",Closed
+SUB-2026-0047,Granite Peak Properties (Galveston),2025-07-15,Vehicle Impact,35696,"Vehicle Impact incident resulting in $35,696 in damages.",Closed
+SUB-2026-0048,Summit Property Management (San Francisco),2024-08-02,Roof Collapse,79583,"Roof partial collapse due to storm damage. Rebuild cost $79,583.",Closed
+SUB-2026-0048,Summit Property Management (San Francisco),2023-07-04,Water Damage,74523,"Water intrusion from plumbing failure causing damage to interior walls. Remediation cost $74,523.",Closed
+SUB-2026-0048,Summit Property Management (San Francisco),2022-11-21,Slip and Fall,22142,"Customer/visitor fall on stairs. Medical and legal costs $22,142.",Closed
+SUB-2026-0048,Summit Property Management (San Francisco),2022-04-03,Pipe Burst,50967,"Pipe Burst incident resulting in $50,967 in damages.",Closed
+SUB-2026-0048,Summit Property Management (San Francisco),2021-05-02,Water Damage,43721,"Water intrusion from roof leak causing damage to flooring. Remediation cost $43,721.",Closed
+SUB-2026-0050,Bayfront Development Co (Jacksonville),2024-07-31,Slip and Fall,6369,"Customer/visitor fall on stairs. Medical and legal costs $6,369.",Open
+SUB-2026-0051,Pacific Ventures Corp (Atlanta),2023-03-20,Lightning Strike,3275,"Lightning Strike incident resulting in $3,275 in damages.",Open
+SUB-2026-0052,Redwood Commercial LLC (Buffalo),2025-09-23,Vehicle Impact,46625,"Vehicle Impact incident resulting in $46,625 in damages.",Closed
+SUB-2026-0052,Redwood Commercial LLC (Buffalo),2025-05-29,Slip and Fall,36103,"Customer/visitor slip on wet floor. Medical and legal costs $36,103.",Open
+SUB-2026-0052,Redwood Commercial LLC (Buffalo),2022-01-20,Vehicle Impact,14853,"Vehicle Impact incident resulting in $14,853 in damages.",Open
+SUB-2026-0052,Redwood Commercial LLC (Buffalo),2021-10-05,Mold,35359,"Mold incident resulting in $35,359 in damages.",Closed
+SUB-2026-0052,Redwood Commercial LLC (Buffalo),2021-03-21,Vandalism,22724,"Vandalism incident resulting in $22,724 in damages.",Closed
+SUB-2026-0053,Sapphire Holdings Corp (Savannah),2024-10-19,Theft,18634,"Break-in resulting in loss of cash and valuables. Claimed amount $18,634.",Closed
+SUB-2026-0053,Sapphire Holdings Corp (Savannah),2024-09-14,Electrical,45614,"Electrical incident resulting in $45,614 in damages.",Closed
+SUB-2026-0053,Sapphire Holdings Corp (Savannah),2024-04-12,Fire,28852,"Kitchen fire resulting in extensive damage to contents. Total incurred $28,852.",Closed
+SUB-2026-0053,Sapphire Holdings Corp (Savannah),2022-12-04,Lightning Strike,47751,"Lightning Strike incident resulting in $47,751 in damages.",Closed
+SUB-2026-0053,Sapphire Holdings Corp (Savannah),2022-07-21,Pipe Burst,90232,"Pipe Burst incident resulting in $90,232 in damages.",Open
+SUB-2026-0053,Sapphire Holdings Corp (Savannah),2022-06-01,Roof Collapse,447096,"Roof structural failure due to storm damage. Rebuild cost $447,096.",Open
+SUB-2026-0053,Sapphire Holdings Corp (Savannah),2021-07-19,Vehicle Impact,9384,"Vehicle Impact incident resulting in $9,384 in damages.",Open
+SUB-2026-0054,Summit Property Management (Key West),2023-09-30,Mold,6769,"Mold incident resulting in $6,769 in damages.",Closed
+SUB-2026-0054,Summit Property Management (Key West),2023-09-26,Electrical,42355,"Electrical incident resulting in $42,355 in damages.",Closed
+SUB-2026-0054,Summit Property Management (Key West),2023-01-06,Mold,13348,"Mold incident resulting in $13,348 in damages.",Closed
+SUB-2026-0054,Summit Property Management (Key West),2021-12-09,Fire,456931,"Electrical panel fire resulting in extensive damage to structure. Total incurred $456,931.",Open
+SUB-2026-0054,Summit Property Management (Key West),2021-01-29,Electrical,35801,"Electrical incident resulting in $35,801 in damages.",Closed
+SUB-2026-0055,Sunrise Properties LLC (Charlotte),2024-09-17,Fire,372331,"Electrical panel fire resulting in partial damage to structure. Total incurred $372,331.",Closed
+SUB-2026-0055,Sunrise Properties LLC (Charlotte),2024-06-01,Theft,18235,"Break-in resulting in loss of inventory. Claimed amount $18,235.",Open
+SUB-2026-0056,Heritage Buildings LLC (Miami),2023-05-03,Roof Collapse,278060,"Roof structural failure due to snow load. Rebuild cost $278,060.",Open
+SUB-2026-0056,Heritage Buildings LLC (Miami),2023-03-31,Vehicle Impact,18814,"Vehicle Impact incident resulting in $18,814 in damages.",Closed
+SUB-2026-0056,Heritage Buildings LLC (Miami),2021-01-20,Wind/Hail,49698,"Severe storm damage to roof and exterior. Siding damaged. Repair cost $49,698.",Open
+SUB-2026-0057,Ironwood Capital Partners (Boston),2025-11-16,Wind/Hail,24625,"Severe storm damage to roof and exterior. Shingles torn off. Repair cost $24,625.",Closed
+SUB-2026-0057,Ironwood Capital Partners (Boston),2023-07-30,Vehicle Impact,38554,"Vehicle Impact incident resulting in $38,554 in damages.",Closed
+SUB-2026-0058,Ironwood Capital Partners (Tucson),2023-10-06,Wind/Hail,112272,"Hurricane damage to roof and exterior. Shingles torn off. Repair cost $112,272.",Closed
+SUB-2026-0059,Sapphire Holdings Corp (Hartford),2024-10-12,Lightning Strike,35989,"Lightning Strike incident resulting in $35,989 in damages.",Closed
+SUB-2026-0059,Sapphire Holdings Corp (Hartford),2024-10-09,Wind/Hail,51612,"Hurricane damage to roof and exterior. Siding damaged. Repair cost $51,612.",Open
+SUB-2026-0059,Sapphire Holdings Corp (Hartford),2023-02-21,Vandalism,28300,"Vandalism incident resulting in $28,300 in damages.",Closed
+SUB-2026-0059,Sapphire Holdings Corp (Hartford),2022-08-26,Vehicle Impact,9740,"Vehicle Impact incident resulting in $9,740 in damages.",Closed
+SUB-2026-0059,Sapphire Holdings Corp (Hartford),2022-07-01,Mold,11547,"Mold incident resulting in $11,547 in damages.",Open
+SUB-2026-0059,Sapphire Holdings Corp (Hartford),2021-07-29,Roof Collapse,480100,"Roof structural failure due to age deterioration. Rebuild cost $480,100.",Closed
+SUB-2026-0060,Beacon Hill Investments (San Diego),2024-10-01,Electrical,30207,"Electrical incident resulting in $30,207 in damages.",Closed
+SUB-2026-0060,Beacon Hill Investments (San Diego),2022-03-30,Theft,44472,"Break-in resulting in loss of cash and valuables. Claimed amount $44,472.",Closed
+SUB-2026-0060,Beacon Hill Investments (San Diego),2021-05-30,Mold,47378,"Mold incident resulting in $47,378 in damages.",Closed

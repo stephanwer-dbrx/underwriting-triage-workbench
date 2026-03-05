@@ -1,0 +1,56 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0039
+Date Received: 2026-01-22
+Broker: BroadStreet Partners (Matthew Johnson)
+Broker Email: matthew.johnson@broadstreetpartners.com
+
+APPLICANT INFORMATION:
+Insured Name: Golden Gate Ventures (Wilmington)
+DBA: Wilmington Office Center
+FEIN: 52-8221845
+Contact: John Smith
+Phone: (210) 300-5239
+
+PROPERTY DETAILS:
+Address: 8400 Sunset Blvd, Wilmington, NC 28401
+Construction Type: Masonry
+Year Built: 1959
+Square Footage: 30,670 sq ft
+Number of Stories: 9
+Occupancy Type: Mixed-Use
+Roof Type: Shingle
+Roof Age: 19 years
+Parking Spaces: 362
+
+COVERAGE REQUESTED:
+Coverage Type: Workers Comp
+Total Insured Value (TIV): $17,158,498
+Requested Coverage Limit: $15,395,985
+Deductible: $25,000
+Effective Date: 2026-03-18
+Expiration Date: 2027-03-18
+
+SAFETY & LOSS PREVENTION:
+Equipment: Backup Generator
+Last Inspection Date: 2024-11-14
+Inspection Grade: C
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-06-12   Roof Collapse      $     69,434  Roof partial collapse due to age deterioration. Rebuild cost
+2024-05-06   Wind/Hail          $    105,587  Hurricane damage to roof and exterior. Siding damaged. Repai
+2023-12-17   Pipe Burst         $     87,157  Pipe Burst incident resulting in $87,157 in damages.
+2023-08-07   Mold               $     45,535  Mold incident resulting in $45,535 in damages.
+2023-08-05   Theft              $     27,545  Break-in resulting in loss of electronics. Claimed amount $2
+2023-03-08   Water Damage       $     61,307  Water intrusion from plumbing failure causing damage to inte
+2022-12-15   Slip and Fall      $     23,483  Customer/visitor trip on uneven surface. Medical and legal c
+2022-09-07   Water Damage       $     35,168  Water intrusion from plumbing failure causing damage to elec
+
+Total Incurred Losses: $455,216 across 8 claim(s)
+
+ADDITIONAL NOTES:
+Applicant expanding operations; expects to add 2 additional locations next year.
+
+--- END OF SUBMISSION ---

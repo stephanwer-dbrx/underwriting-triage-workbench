@@ -1,0 +1,50 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0012
+Date Received: 2026-01-13
+Broker: Risk Strategies (Rachel Kim)
+Broker Email: rachel.kim@riskstrategies.com
+
+APPLICANT INFORMATION:
+Insured Name: Summit Property Management (Boston)
+DBA: None
+FEIN: 30-5024269
+Contact: Jane Doe
+Phone: (765) 276-3564
+
+PROPERTY DETAILS:
+Address: 6332 River Rd, Boston, MA 02101
+Construction Type: Frame
+Year Built: 1993
+Square Footage: 114,415 sq ft
+Number of Stories: 7
+Occupancy Type: Multi-Family Residential
+Roof Type: Modified Bitumen
+Roof Age: 20 years
+Parking Spaces: 250
+
+COVERAGE REQUESTED:
+Coverage Type: BOP
+Total Insured Value (TIV): $20,993,721
+Requested Coverage Limit: $18,276,899
+Deductible: $5,000
+Effective Date: 2026-02-09
+Expiration Date: 2027-02-09
+
+SAFETY & LOSS PREVENTION:
+Equipment: None reported
+Last Inspection Date: 2025-04-09
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-12-18   Slip and Fall      $     47,070  Customer/visitor trip on uneven surface. Medical and legal c
+2022-06-29   Wind/Hail          $     23,719  Severe storm damage to roof and exterior. Windows broken. Re
+
+Total Incurred Losses: $70,789 across 2 claim(s)
+
+ADDITIONAL NOTES:
+Previous carrier non-renewed due to frequency of claims.
+
+--- END OF SUBMISSION ---

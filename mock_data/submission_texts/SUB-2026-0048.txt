@@ -1,0 +1,53 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0048
+Date Received: 2026-01-19
+Broker: Gallagher (Maria Garcia)
+Broker Email: maria.garcia@gallagher.com
+
+APPLICANT INFORMATION:
+Insured Name: Summit Property Management (San Francisco)
+DBA: San Francisco Multi-Family Residential Center
+FEIN: 32-9228157
+Contact: John Smith
+Phone: (292) 257-4811
+
+PROPERTY DETAILS:
+Address: 6463 Ocean Dr, San Francisco, CA 94101
+Construction Type: Mixed
+Year Built: 1977
+Square Footage: 9,394 sq ft
+Number of Stories: 4
+Occupancy Type: Office
+Roof Type: Shingle
+Roof Age: 16 years
+Parking Spaces: 10
+
+COVERAGE REQUESTED:
+Coverage Type: BOP
+Total Insured Value (TIV): $47,707,923
+Requested Coverage Limit: $43,422,236
+Deductible: $100,000
+Effective Date: 2026-03-10
+Expiration Date: 2027-03-10
+
+SAFETY & LOSS PREVENTION:
+Equipment: Burglar Alarm, Security Cameras, Emergency Lighting, Backup Generator
+Last Inspection Date: 2025-06-04
+Inspection Grade: C
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-08-02   Roof Collapse      $     79,583  Roof partial collapse due to storm damage. Rebuild cost $79,
+2023-07-04   Water Damage       $     74,523  Water intrusion from plumbing failure causing damage to inte
+2022-11-21   Slip and Fall      $     22,142  Customer/visitor fall on stairs. Medical and legal costs $22
+2022-04-03   Pipe Burst         $     50,967  Pipe Burst incident resulting in $50,967 in damages.
+2021-05-02   Water Damage       $     43,721  Water intrusion from roof leak causing damage to flooring. R
+
+Total Incurred Losses: $270,936 across 5 claim(s)
+
+ADDITIONAL NOTES:
+Building shares wall with adjacent restaurant - fire exposure concern.
+
+--- END OF SUBMISSION ---

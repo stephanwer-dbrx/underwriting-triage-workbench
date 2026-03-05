@@ -1,0 +1,50 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0031
+Date Received: 2026-01-02
+Broker: Gallagher (Maria Garcia)
+Broker Email: maria.garcia@gallagher.com
+
+APPLICANT INFORMATION:
+Insured Name: Sterling Asset Group (New Orleans)
+DBA: None
+FEIN: 95-2983483
+Contact: Maria Lopez
+Phone: (514) 363-7642
+
+PROPERTY DETAILS:
+Address: 4164 Oak Ave, New Orleans, LA 70112
+Construction Type: Wood Frame
+Year Built: 2004
+Square Footage: 88,409 sq ft
+Number of Stories: 9
+Occupancy Type: Manufacturing
+Roof Type: Modified Bitumen
+Roof Age: 4 years
+Parking Spaces: 337
+
+COVERAGE REQUESTED:
+Coverage Type: BOP
+Total Insured Value (TIV): $20,763,242
+Requested Coverage Limit: $18,162,401
+Deductible: $100,000
+Effective Date: 2026-02-01
+Expiration Date: 2027-02-01
+
+SAFETY & LOSS PREVENTION:
+Equipment: Hurricane Shutters, Burglar Alarm
+Last Inspection Date: 2025-04-22
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2023-12-18   Lightning Strike   $     24,709  Lightning Strike incident resulting in $24,709 in damages.
+2023-09-07   Wind/Hail          $    124,269  Hurricane damage to roof and exterior. Windows broken. Repai
+
+Total Incurred Losses: $148,978 across 2 claim(s)
+
+ADDITIONAL NOTES:
+Tenant is requesting expedited quote - competing offer from another carrier.
+
+--- END OF SUBMISSION ---

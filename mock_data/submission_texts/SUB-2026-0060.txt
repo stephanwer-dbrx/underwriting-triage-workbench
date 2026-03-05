@@ -1,0 +1,51 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0060
+Date Received: 2026-02-18
+Broker: Hub International (David Thompson)
+Broker Email: david.thompson@hubinternational.com
+
+APPLICANT INFORMATION:
+Insured Name: Beacon Hill Investments (San Diego)
+DBA: San Diego Manufacturing Center
+FEIN: 26-3699938
+Contact: David Park
+Phone: (461) 205-6415
+
+PROPERTY DETAILS:
+Address: 9055 Commerce Blvd, San Diego, CA 92101
+Construction Type: Reinforced Concrete
+Year Built: 1979
+Square Footage: 51,014 sq ft
+Number of Stories: 12
+Occupancy Type: Warehouse
+Roof Type: Built-Up
+Roof Age: 5 years
+Parking Spaces: 485
+
+COVERAGE REQUESTED:
+Coverage Type: BOP
+Total Insured Value (TIV): $12,163,193
+Requested Coverage Limit: $11,196,509
+Deductible: $5,000
+Effective Date: 2026-03-06
+Expiration Date: 2027-03-06
+
+SAFETY & LOSS PREVENTION:
+Equipment: Sprinkler System, Smoke Detectors, Backup Generator, Fire Extinguishers
+Last Inspection Date: 2024-04-25
+Inspection Grade: C
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-10-01   Electrical         $     30,207  Electrical incident resulting in $30,207 in damages.
+2022-03-30   Theft              $     44,472  Break-in resulting in loss of cash and valuables. Claimed am
+2021-05-30   Mold               $     47,378  Mold incident resulting in $47,378 in damages.
+
+Total Incurred Losses: $122,057 across 3 claim(s)
+
+ADDITIONAL NOTES:
+None
+
+--- END OF SUBMISSION ---

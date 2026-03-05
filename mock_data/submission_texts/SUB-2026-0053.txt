@@ -1,0 +1,55 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0053
+Date Received: 2026-02-27
+Broker: NFP Corp (Daniel Anderson)
+Broker Email: daniel.anderson@nfpcorp.com
+
+APPLICANT INFORMATION:
+Insured Name: Sapphire Holdings Corp (Savannah)
+DBA: Savannah Data Center Center
+FEIN: 54-3743303
+Contact: Robert Kim
+Phone: (966) 905-2480
+
+PROPERTY DETAILS:
+Address: 6135 River Rd, Savannah, GA 31401
+Construction Type: Steel Frame
+Year Built: 2005
+Square Footage: 10,011 sq ft
+Number of Stories: 1
+Occupancy Type: Hotel
+Roof Type: Built-Up
+Roof Age: 6 years
+Parking Spaces: 447
+
+COVERAGE REQUESTED:
+Coverage Type: Workers Comp
+Total Insured Value (TIV): $16,736,190
+Requested Coverage Limit: $13,585,435
+Deductible: $100,000
+Effective Date: 2026-03-24
+Expiration Date: 2027-03-24
+
+SAFETY & LOSS PREVENTION:
+Equipment: Burglar Alarm
+Last Inspection Date: 2024-02-09
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-10-19   Theft              $     18,634  Break-in resulting in loss of cash and valuables. Claimed am
+2024-09-14   Electrical         $     45,614  Electrical incident resulting in $45,614 in damages.
+2024-04-12   Fire               $     28,852  Kitchen fire resulting in extensive damage to contents. Tota
+2022-12-04   Lightning Strike   $     47,751  Lightning Strike incident resulting in $47,751 in damages.
+2022-07-21   Pipe Burst         $     90,232  Pipe Burst incident resulting in $90,232 in damages.
+2022-06-01   Roof Collapse      $    447,096  Roof structural failure due to storm damage. Rebuild cost $4
+2021-07-19   Vehicle Impact     $      9,384  Vehicle Impact incident resulting in $9,384 in damages.
+
+Total Incurred Losses: $687,563 across 7 claim(s)
+
+ADDITIONAL NOTES:
+Applicant expanding operations; expects to add 2 additional locations next year.
+
+--- END OF SUBMISSION ---

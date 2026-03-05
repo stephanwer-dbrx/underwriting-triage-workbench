@@ -1,0 +1,53 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0015
+Date Received: 2026-02-18
+Broker: Gallagher (Maria Garcia)
+Broker Email: maria.garcia@gallagher.com
+
+APPLICANT INFORMATION:
+Insured Name: Atlantic Realty Trust (Pensacola)
+DBA: None
+FEIN: 26-9427047
+Contact: David Park
+Phone: (539) 302-8213
+
+PROPERTY DETAILS:
+Address: 3190 Walnut St, Pensacola, FL 32501
+Construction Type: Frame
+Year Built: 2004
+Square Footage: 13,441 sq ft
+Number of Stories: 9
+Occupancy Type: Multi-Family Residential
+Roof Type: Built-Up
+Roof Age: 5 years
+Parking Spaces: 219
+
+COVERAGE REQUESTED:
+Coverage Type: Professional Liability
+Total Insured Value (TIV): $21,852,451
+Requested Coverage Limit: $20,178,805
+Deductible: $250,000
+Effective Date: 2026-03-28
+Expiration Date: 2027-03-28
+
+SAFETY & LOSS PREVENTION:
+Equipment: Security Cameras, Fire Alarm, Backup Generator, Fire Extinguishers, Hurricane Shutters
+Last Inspection Date: 2024-12-21
+Inspection Grade: C
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2025-06-19   Water Damage       $     81,904  Water intrusion from plumbing failure causing damage to inve
+2024-08-23   Fire               $    471,570  Kitchen fire resulting in extensive damage to structure. Tot
+2023-10-17   Roof Collapse      $    100,034  Roof partial collapse due to snow load. Rebuild cost $100,03
+2022-12-09   Roof Collapse      $    181,842  Roof partial collapse due to snow load. Rebuild cost $181,84
+2022-04-11   Lightning Strike   $      6,923  Lightning Strike incident resulting in $6,923 in damages.
+
+Total Incurred Losses: $842,273 across 5 claim(s)
+
+ADDITIONAL NOTES:
+Insured has been with current carrier for 15+ years; shopping due to premium increase.
+
+--- END OF SUBMISSION ---

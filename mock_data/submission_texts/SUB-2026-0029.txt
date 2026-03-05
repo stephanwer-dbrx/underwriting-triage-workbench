@@ -1,0 +1,49 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0029
+Date Received: 2026-03-04
+Broker: Acrisure (Christopher Wilson)
+Broker Email: christopher.wilson@acrisure.com
+
+APPLICANT INFORMATION:
+Insured Name: Sapphire Holdings Corp (Springfield)
+DBA: Springfield Medical Office Center
+FEIN: 46-3044708
+Contact: David Park
+Phone: (892) 756-7220
+
+PROPERTY DETAILS:
+Address: 8032 Birch Way, Springfield, IL 62701
+Construction Type: Reinforced Concrete
+Year Built: 1990
+Square Footage: 80,017 sq ft
+Number of Stories: 14
+Occupancy Type: Medical Office
+Roof Type: Single-Ply
+Roof Age: 10 years
+Parking Spaces: 31
+
+COVERAGE REQUESTED:
+Coverage Type: BOP
+Total Insured Value (TIV): $19,894,739
+Requested Coverage Limit: $18,133,463
+Deductible: $250,000
+Effective Date: 2026-04-07
+Expiration Date: 2027-04-07
+
+SAFETY & LOSS PREVENTION:
+Equipment: Fire Alarm, Emergency Lighting, Backup Generator, Flood Barriers, Security Cameras
+Last Inspection Date: 2024-07-30
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2022-02-18   Flooding           $    167,151  Storm surge causing structural water damage. Total loss $167
+
+Total Incurred Losses: $167,151 across 1 claim(s)
+
+ADDITIONAL NOTES:
+None
+
+--- END OF SUBMISSION ---

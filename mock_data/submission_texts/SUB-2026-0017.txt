@@ -1,0 +1,55 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0017
+Date Received: 2026-01-03
+Broker: Gallagher (Maria Garcia)
+Broker Email: maria.garcia@gallagher.com
+
+APPLICANT INFORMATION:
+Insured Name: Ironwood Capital Partners (Charleston)
+DBA: None
+FEIN: 82-4442778
+Contact: John Smith
+Phone: (983) 767-4394
+
+PROPERTY DETAILS:
+Address: 5976 Main St, Charleston, SC 29401
+Construction Type: Mixed
+Year Built: 1990
+Square Footage: 26,031 sq ft
+Number of Stories: 4
+Occupancy Type: Restaurant
+Roof Type: Metal
+Roof Age: 25 years
+Parking Spaces: 85
+
+COVERAGE REQUESTED:
+Coverage Type: Professional Liability
+Total Insured Value (TIV): $44,977,657
+Requested Coverage Limit: $34,346,366
+Deductible: $250,000
+Effective Date: 2026-01-20
+Expiration Date: 2027-01-20
+
+SAFETY & LOSS PREVENTION:
+Equipment: Sprinkler System, Smoke Detectors, Security Cameras, Fire Alarm
+Last Inspection Date: 2024-05-28
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2025-08-22   Vehicle Impact     $     27,131  Vehicle Impact incident resulting in $27,131 in damages.
+2025-06-24   Wind/Hail          $     33,816  Severe storm damage to roof and exterior. Shingles torn off.
+2023-12-14   Fire               $    415,943  Kitchen fire resulting in extensive damage to structure. Tot
+2023-11-02   Roof Collapse      $    250,548  Roof structural failure due to age deterioration. Rebuild co
+2023-07-28   Pipe Burst         $     13,165  Pipe Burst incident resulting in $13,165 in damages.
+2022-10-22   Roof Collapse      $    102,769  Roof partial collapse due to age deterioration. Rebuild cost
+2021-07-06   Fire               $     73,879  Kitchen fire resulting in extensive damage to contents. Tota
+
+Total Incurred Losses: $917,251 across 7 claim(s)
+
+ADDITIONAL NOTES:
+None
+
+--- END OF SUBMISSION ---

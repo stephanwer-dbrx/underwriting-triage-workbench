@@ -1,0 +1,53 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0046
+Date Received: 2026-01-26
+Broker: AssuredPartners (Lisa Taylor)
+Broker Email: lisa.taylor@assuredpartners.com
+
+APPLICANT INFORMATION:
+Insured Name: Emerald City Realty (Seattle)
+DBA: None
+FEIN: 23-3757754
+Contact: Maria Lopez
+Phone: (677) 521-7660
+
+PROPERTY DETAILS:
+Address: 4878 Spruce Ct, Seattle, WA 98101
+Construction Type: Frame
+Year Built: 2005
+Square Footage: 85,376 sq ft
+Number of Stories: 9
+Occupancy Type: Medical Office
+Roof Type: Single-Ply
+Roof Age: 15 years
+Parking Spaces: 167
+
+COVERAGE REQUESTED:
+Coverage Type: Commercial Auto
+Total Insured Value (TIV): $30,884,065
+Requested Coverage Limit: $24,138,576
+Deductible: $5,000
+Effective Date: 2026-02-17
+Expiration Date: 2027-02-17
+
+SAFETY & LOSS PREVENTION:
+Equipment: Fire Alarm, Hurricane Shutters
+Last Inspection Date: 2025-06-24
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2025-08-20   Lightning Strike   $     46,670  Lightning Strike incident resulting in $46,670 in damages.
+2024-10-18   Slip and Fall      $     18,050  Customer/visitor slip on wet floor. Medical and legal costs 
+2023-10-14   Water Damage       $    105,330  Water intrusion from roof leak causing damage to flooring. R
+2022-02-09   Pipe Burst         $    121,242  Pipe Burst incident resulting in $121,242 in damages.
+2021-05-07   Mold               $     15,567  Mold incident resulting in $15,567 in damages.
+
+Total Incurred Losses: $306,859 across 5 claim(s)
+
+ADDITIONAL NOTES:
+Previous carrier non-renewed due to frequency of claims.
+
+--- END OF SUBMISSION ---

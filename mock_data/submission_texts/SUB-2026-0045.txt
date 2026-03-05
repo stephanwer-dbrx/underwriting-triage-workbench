@@ -1,0 +1,51 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0045
+Date Received: 2026-02-21
+Broker: Acrisure (Christopher Wilson)
+Broker Email: christopher.wilson@acrisure.com
+
+APPLICANT INFORMATION:
+Insured Name: Trident Real Estate (Atlanta)
+DBA: Atlanta Manufacturing Center
+FEIN: 51-2449308
+Contact: David Park
+Phone: (667) 208-7044
+
+PROPERTY DETAILS:
+Address: 1376 Industrial Pkwy, Atlanta, GA 30301
+Construction Type: Masonry
+Year Built: 1970
+Square Footage: 49,014 sq ft
+Number of Stories: 5
+Occupancy Type: Data Center
+Roof Type: Metal
+Roof Age: 24 years
+Parking Spaces: 328
+
+COVERAGE REQUESTED:
+Coverage Type: General Liability
+Total Insured Value (TIV): $15,477,695
+Requested Coverage Limit: $14,569,176
+Deductible: $5,000
+Effective Date: 2026-03-11
+Expiration Date: 2027-03-11
+
+SAFETY & LOSS PREVENTION:
+Equipment: Emergency Lighting, Backup Generator, Burglar Alarm
+Last Inspection Date: 2024-05-22
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-12-06   Electrical         $     31,045  Electrical incident resulting in $31,045 in damages.
+2021-11-05   Water Damage       $    112,488  Water intrusion from plumbing failure causing damage to elec
+2021-08-01   Theft              $     35,721  Break-in resulting in loss of equipment. Claimed amount $35,
+
+Total Incurred Losses: $179,254 across 3 claim(s)
+
+ADDITIONAL NOTES:
+Property located in flood zone AE - requires separate flood coverage.
+
+--- END OF SUBMISSION ---

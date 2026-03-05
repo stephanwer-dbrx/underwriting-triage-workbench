@@ -1,0 +1,52 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0043
+Date Received: 2026-01-19
+Broker: USI Insurance (Jennifer Lee)
+Broker Email: jennifer.lee@usiinsurance.com
+
+APPLICANT INFORMATION:
+Insured Name: Redwood Commercial LLC (Austin)
+DBA: None
+FEIN: 88-3753418
+Contact: Maria Lopez
+Phone: (559) 939-4490
+
+PROPERTY DETAILS:
+Address: 1563 Pine Rd, Austin, TX 73301
+Construction Type: Wood Frame
+Year Built: 1995
+Square Footage: 37,947 sq ft
+Number of Stories: 12
+Occupancy Type: Warehouse
+Roof Type: Tile
+Roof Age: 20 years
+Parking Spaces: 361
+
+COVERAGE REQUESTED:
+Coverage Type: Commercial Auto
+Total Insured Value (TIV): $26,183,974
+Requested Coverage Limit: $24,404,462
+Deductible: $10,000
+Effective Date: 2026-02-06
+Expiration Date: 2027-02-06
+
+SAFETY & LOSS PREVENTION:
+Equipment: Fire Alarm
+Last Inspection Date: 2025-08-22
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2025-05-15   Lightning Strike   $      2,757  Lightning Strike incident resulting in $2,757 in damages.
+2025-03-22   Fire               $    334,106  Kitchen fire resulting in significant damage to structure. T
+2024-01-24   Pipe Burst         $     50,290  Pipe Burst incident resulting in $50,290 in damages.
+2023-10-11   Vandalism          $      8,388  Vandalism incident resulting in $8,388 in damages.
+
+Total Incurred Losses: $395,541 across 4 claim(s)
+
+ADDITIONAL NOTES:
+Located within 1 mile of active wildfire zone per CAL FIRE maps.
+
+--- END OF SUBMISSION ---

@@ -1,0 +1,45 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0001
+Date Received: 2026-01-12
+Broker: Gallagher (Maria Garcia)
+Broker Email: maria.garcia@gallagher.com
+
+APPLICANT INFORMATION:
+Insured Name: Beacon Hill Investments (Baton Rouge)
+DBA: None
+FEIN: 21-4668136
+Contact: Jane Doe
+Phone: (717) 816-1434
+
+PROPERTY DETAILS:
+Address: 1924 Oak Ave, Baton Rouge, LA 70801
+Construction Type: Mixed
+Year Built: 1986
+Square Footage: 28,868 sq ft
+Number of Stories: 4
+Occupancy Type: Mixed-Use
+Roof Type: Tile
+Roof Age: 8 years
+Parking Spaces: 239
+
+COVERAGE REQUESTED:
+Coverage Type: Workers Comp
+Total Insured Value (TIV): $45,912,533
+Requested Coverage Limit: $42,340,552
+Deductible: $100,000
+Effective Date: 2026-03-04
+Expiration Date: 2027-03-04
+
+SAFETY & LOSS PREVENTION:
+Equipment: Sprinkler System, Security Cameras
+Last Inspection Date: 2024-09-26
+Inspection Grade: C
+
+PRIOR LOSS HISTORY (Last 5 Years):
+No prior losses reported in the last 5 years.
+
+ADDITIONAL NOTES:
+Previous carrier non-renewed due to frequency of claims.
+
+--- END OF SUBMISSION ---

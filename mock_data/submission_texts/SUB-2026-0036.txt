@@ -1,0 +1,51 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0036
+Date Received: 2026-03-02
+Broker: Hub International (David Thompson)
+Broker Email: david.thompson@hubinternational.com
+
+APPLICANT INFORMATION:
+Insured Name: Sunrise Properties LLC (Springfield)
+DBA: None
+FEIN: 73-8279795
+Contact: Sarah Jones
+Phone: (539) 779-2562
+
+PROPERTY DETAILS:
+Address: 7620 Industrial Pkwy, Springfield, IL 62701
+Construction Type: Mixed
+Year Built: 1983
+Square Footage: 10,305 sq ft
+Number of Stories: 15
+Occupancy Type: Office
+Roof Type: Single-Ply
+Roof Age: 7 years
+Parking Spaces: 471
+
+COVERAGE REQUESTED:
+Coverage Type: Professional Liability
+Total Insured Value (TIV): $6,774,712
+Requested Coverage Limit: $5,565,991
+Deductible: $50,000
+Effective Date: 2026-03-19
+Expiration Date: 2027-03-19
+
+SAFETY & LOSS PREVENTION:
+Equipment: Hurricane Shutters, Backup Generator, Smoke Detectors, Sprinkler System, Fire Extinguishers
+Last Inspection Date: 2024-01-02
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-02-29   Theft              $     38,138  Break-in resulting in loss of cash and valuables. Claimed am
+2024-01-18   Roof Collapse      $    370,038  Roof structural failure due to age deterioration. Rebuild co
+2023-10-23   Lightning Strike   $     23,666  Lightning Strike incident resulting in $23,666 in damages.
+
+Total Incurred Losses: $431,842 across 3 claim(s)
+
+ADDITIONAL NOTES:
+Property located in flood zone AE - requires separate flood coverage.
+
+--- END OF SUBMISSION ---

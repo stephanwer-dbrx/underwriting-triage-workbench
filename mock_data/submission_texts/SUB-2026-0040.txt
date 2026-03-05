@@ -1,0 +1,50 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0040
+Date Received: 2026-03-05
+Broker: Marsh McLennan (James Mitchell)
+Broker Email: james.mitchell@marshmclennan.com
+
+APPLICANT INFORMATION:
+Insured Name: Sapphire Holdings Corp (Jacksonville)
+DBA: Jacksonville Hotel Center
+FEIN: 72-3806047
+Contact: John Smith
+Phone: (778) 231-4613
+
+PROPERTY DETAILS:
+Address: 7489 Commerce Blvd, Jacksonville, FL 32099
+Construction Type: Steel Frame
+Year Built: 2000
+Square Footage: 53,151 sq ft
+Number of Stories: 1
+Occupancy Type: Manufacturing
+Roof Type: Single-Ply
+Roof Age: 18 years
+Parking Spaces: 157
+
+COVERAGE REQUESTED:
+Coverage Type: General Liability
+Total Insured Value (TIV): $26,266,057
+Requested Coverage Limit: $25,981,036
+Deductible: $100,000
+Effective Date: 2026-04-14
+Expiration Date: 2027-04-14
+
+SAFETY & LOSS PREVENTION:
+Equipment: Hurricane Shutters, Backup Generator, Fire Alarm
+Last Inspection Date: 2024-04-25
+Inspection Grade: A
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2022-09-02   Water Damage       $    122,894  Water intrusion from plumbing failure causing damage to inte
+2022-07-03   Mold               $     36,593  Mold incident resulting in $36,593 in damages.
+
+Total Incurred Losses: $159,487 across 2 claim(s)
+
+ADDITIONAL NOTES:
+Building recently renovated with new HVAC and electrical systems.
+
+--- END OF SUBMISSION ---

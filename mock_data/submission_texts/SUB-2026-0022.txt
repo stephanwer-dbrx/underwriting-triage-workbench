@@ -1,0 +1,52 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0022
+Date Received: 2026-01-25
+Broker: BroadStreet Partners (Matthew Johnson)
+Broker Email: matthew.johnson@broadstreetpartners.com
+
+APPLICANT INFORMATION:
+Insured Name: Emerald City Realty (Honolulu)
+DBA: Honolulu Multi-Family Residential Center
+FEIN: 46-7406756
+Contact: David Park
+Phone: (740) 628-3655
+
+PROPERTY DETAILS:
+Address: 3991 River Rd, Honolulu, HI 96801
+Construction Type: Tilt-Up Concrete
+Year Built: 1991
+Square Footage: 63,342 sq ft
+Number of Stories: 4
+Occupancy Type: Data Center
+Roof Type: Single-Ply
+Roof Age: 28 years
+Parking Spaces: 138
+
+COVERAGE REQUESTED:
+Coverage Type: Property
+Total Insured Value (TIV): $36,336,881
+Requested Coverage Limit: $28,043,007
+Deductible: $50,000
+Effective Date: 2026-03-03
+Expiration Date: 2027-03-03
+
+SAFETY & LOSS PREVENTION:
+Equipment: Backup Generator, Emergency Lighting, Fire Alarm, Flood Barriers, Smoke Detectors
+Last Inspection Date: 2025-07-28
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2023-10-26   Electrical         $     16,451  Electrical incident resulting in $16,451 in damages.
+2022-08-11   Vehicle Impact     $     46,617  Vehicle Impact incident resulting in $46,617 in damages.
+2021-08-16   Mold               $     19,881  Mold incident resulting in $19,881 in damages.
+2021-06-21   Mold               $     11,506  Mold incident resulting in $11,506 in damages.
+
+Total Incurred Losses: $94,455 across 4 claim(s)
+
+ADDITIONAL NOTES:
+Located within 1 mile of active wildfire zone per CAL FIRE maps.
+
+--- END OF SUBMISSION ---

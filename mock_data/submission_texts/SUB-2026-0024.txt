@@ -1,0 +1,52 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0024
+Date Received: 2026-01-18
+Broker: Risk Strategies (Rachel Kim)
+Broker Email: rachel.kim@riskstrategies.com
+
+APPLICANT INFORMATION:
+Insured Name: Trident Real Estate (Wilmington)
+DBA: Wilmington Office Center
+FEIN: 35-1734947
+Contact: Jane Doe
+Phone: (242) 523-6080
+
+PROPERTY DETAILS:
+Address: 826 Ocean Dr, Wilmington, NC 28401
+Construction Type: Mixed
+Year Built: 1998
+Square Footage: 123,798 sq ft
+Number of Stories: 7
+Occupancy Type: Mixed-Use
+Roof Type: Tile
+Roof Age: 9 years
+Parking Spaces: 28
+
+COVERAGE REQUESTED:
+Coverage Type: Professional Liability
+Total Insured Value (TIV): $47,166,782
+Requested Coverage Limit: $39,787,980
+Deductible: $10,000
+Effective Date: 2026-02-05
+Expiration Date: 2027-02-05
+
+SAFETY & LOSS PREVENTION:
+Equipment: Burglar Alarm, Smoke Detectors, Emergency Lighting, Fire Extinguishers, Sprinkler System
+Last Inspection Date: 2024-01-31
+Inspection Grade: C
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2025-06-29   Fire               $    406,200  Kitchen fire resulting in partial damage to structure. Total
+2022-09-20   Vehicle Impact     $     40,493  Vehicle Impact incident resulting in $40,493 in damages.
+2022-07-17   Pipe Burst         $     20,036  Pipe Burst incident resulting in $20,036 in damages.
+2022-07-14   Fire               $    444,085  Kitchen fire resulting in significant damage to structure. T
+
+Total Incurred Losses: $910,814 across 4 claim(s)
+
+ADDITIONAL NOTES:
+None
+
+--- END OF SUBMISSION ---

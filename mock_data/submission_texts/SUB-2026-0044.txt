@@ -1,0 +1,52 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0044
+Date Received: 2026-01-27
+Broker: NFP Corp (Daniel Anderson)
+Broker Email: daniel.anderson@nfpcorp.com
+
+APPLICANT INFORMATION:
+Insured Name: Granite Peak Properties (Charleston)
+DBA: Charleston Medical Office Center
+FEIN: 85-2109227
+Contact: Robert Kim
+Phone: (915) 647-4909
+
+PROPERTY DETAILS:
+Address: 6906 Sunset Blvd, Charleston, SC 29401
+Construction Type: Frame
+Year Built: 1965
+Square Footage: 74,736 sq ft
+Number of Stories: 4
+Occupancy Type: Retail
+Roof Type: Tile
+Roof Age: 4 years
+Parking Spaces: 242
+
+COVERAGE REQUESTED:
+Coverage Type: Workers Comp
+Total Insured Value (TIV): $6,110,104
+Requested Coverage Limit: $4,845,141
+Deductible: $100,000
+Effective Date: 2026-02-19
+Expiration Date: 2027-02-19
+
+SAFETY & LOSS PREVENTION:
+Equipment: Sprinkler System, Smoke Detectors, Security Cameras, Hurricane Shutters
+Last Inspection Date: 2025-11-20
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2025-10-26   Roof Collapse      $    112,493  Roof partial collapse due to snow load. Rebuild cost $112,49
+2025-04-29   Water Damage       $     92,821  Water intrusion from roof leak causing damage to electrical 
+2024-12-07   Water Damage       $     47,947  Water intrusion from plumbing failure causing damage to elec
+2022-05-16   Water Damage       $    128,670  Water intrusion from plumbing failure causing damage to floo
+
+Total Incurred Losses: $381,931 across 4 claim(s)
+
+ADDITIONAL NOTES:
+Previous carrier non-renewed due to frequency of claims.
+
+--- END OF SUBMISSION ---

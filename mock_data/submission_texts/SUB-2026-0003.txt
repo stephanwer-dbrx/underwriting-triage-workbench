@@ -1,0 +1,54 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0003
+Date Received: 2026-02-28
+Broker: Patriot National (Andrew Moore)
+Broker Email: andrew.moore@patriotnational.com
+
+APPLICANT INFORMATION:
+Insured Name: Pinnacle Real Estate (Houston)
+DBA: None
+FEIN: 81-5408072
+Contact: Sarah Jones
+Phone: (798) 638-7543
+
+PROPERTY DETAILS:
+Address: 6672 Spruce Ct, Houston, TX 77001
+Construction Type: Steel Frame
+Year Built: 1982
+Square Footage: 57,738 sq ft
+Number of Stories: 4
+Occupancy Type: Warehouse
+Roof Type: Shingle
+Roof Age: 16 years
+Parking Spaces: 56
+
+COVERAGE REQUESTED:
+Coverage Type: Professional Liability
+Total Insured Value (TIV): $44,485,744
+Requested Coverage Limit: $37,802,623
+Deductible: $250,000
+Effective Date: 2026-03-23
+Expiration Date: 2027-03-23
+
+SAFETY & LOSS PREVENTION:
+Equipment: None reported
+Last Inspection Date: 2025-08-12
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2025-12-05   Mold               $     21,153  Mold incident resulting in $21,153 in damages.
+2024-10-28   Flooding           $    418,676  Flash flood causing structural water damage. Total loss $418
+2024-09-13   Vehicle Impact     $     37,031  Vehicle Impact incident resulting in $37,031 in damages.
+2024-07-09   Wind/Hail          $    115,666  Hurricane damage to roof and exterior. Siding damaged. Repai
+2023-11-06   Fire               $    481,402  Electrical panel fire resulting in partial damage to structu
+2023-06-17   Flooding           $    261,708  Storm surge causing basement flooding. Total loss $261,708.
+
+Total Incurred Losses: $1,335,636 across 6 claim(s)
+
+ADDITIONAL NOTES:
+Property located in flood zone AE - requires separate flood coverage.
+
+--- END OF SUBMISSION ---

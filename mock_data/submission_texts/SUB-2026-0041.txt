@@ -1,0 +1,50 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0041
+Date Received: 2026-02-07
+Broker: Alliant Insurance (Amanda Martinez)
+Broker Email: amanda.martinez@alliantinsurance.com
+
+APPLICANT INFORMATION:
+Insured Name: Emerald City Realty (Sacramento)
+DBA: None
+FEIN: 27-7905438
+Contact: John Smith
+Phone: (483) 871-3078
+
+PROPERTY DETAILS:
+Address: 2381 Birch Way, Sacramento, CA 95801
+Construction Type: Wood Frame
+Year Built: 1962
+Square Footage: 143,234 sq ft
+Number of Stories: 14
+Occupancy Type: Warehouse
+Roof Type: Single-Ply
+Roof Age: 5 years
+Parking Spaces: 374
+
+COVERAGE REQUESTED:
+Coverage Type: BOP
+Total Insured Value (TIV): $11,799,613
+Requested Coverage Limit: $9,405,425
+Deductible: $250,000
+Effective Date: 2026-03-11
+Expiration Date: 2027-03-11
+
+SAFETY & LOSS PREVENTION:
+Equipment: Fire Extinguishers
+Last Inspection Date: 2024-07-19
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-03-28   Pipe Burst         $     75,442  Pipe Burst incident resulting in $75,442 in damages.
+2023-09-27   Electrical         $     39,139  Electrical incident resulting in $39,139 in damages.
+
+Total Incurred Losses: $114,581 across 2 claim(s)
+
+ADDITIONAL NOTES:
+Property located in flood zone AE - requires separate flood coverage.
+
+--- END OF SUBMISSION ---

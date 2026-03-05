@@ -1,0 +1,52 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0008
+Date Received: 2026-02-11
+Broker: NFP Corp (Daniel Anderson)
+Broker Email: daniel.anderson@nfpcorp.com
+
+APPLICANT INFORMATION:
+Insured Name: Bayfront Development Co (Portland)
+DBA: None
+FEIN: 34-8053918
+Contact: Sarah Jones
+Phone: (588) 893-3851
+
+PROPERTY DETAILS:
+Address: 7166 Elm Dr, Portland, OR 97201
+Construction Type: Mixed
+Year Built: 1995
+Square Footage: 80,727 sq ft
+Number of Stories: 10
+Occupancy Type: Manufacturing
+Roof Type: Tile
+Roof Age: 18 years
+Parking Spaces: 436
+
+COVERAGE REQUESTED:
+Coverage Type: Property
+Total Insured Value (TIV): $34,532,415
+Requested Coverage Limit: $27,376,794
+Deductible: $50,000
+Effective Date: 2026-03-22
+Expiration Date: 2027-03-22
+
+SAFETY & LOSS PREVENTION:
+Equipment: Smoke Detectors, Burglar Alarm
+Last Inspection Date: 2024-09-18
+Inspection Grade: C
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2023-08-11   Vehicle Impact     $     29,977  Vehicle Impact incident resulting in $29,977 in damages.
+2023-04-29   Pipe Burst         $     55,970  Pipe Burst incident resulting in $55,970 in damages.
+2021-07-11   Mold               $     16,392  Mold incident resulting in $16,392 in damages.
+2021-04-13   Flooding           $    155,651  Flash flood causing structural water damage. Total loss $155
+
+Total Incurred Losses: $257,990 across 4 claim(s)
+
+ADDITIONAL NOTES:
+Located within 1 mile of active wildfire zone per CAL FIRE maps.
+
+--- END OF SUBMISSION ---

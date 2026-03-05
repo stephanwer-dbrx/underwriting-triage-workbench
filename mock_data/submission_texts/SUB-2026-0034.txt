@@ -1,0 +1,49 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0034
+Date Received: 2026-01-25
+Broker: Hub International (David Thompson)
+Broker Email: david.thompson@hubinternational.com
+
+APPLICANT INFORMATION:
+Insured Name: Pinnacle Real Estate (Charlotte)
+DBA: None
+FEIN: 19-4156856
+Contact: David Park
+Phone: (941) 887-4555
+
+PROPERTY DETAILS:
+Address: 8783 Maple Ln, Charlotte, NC 28201
+Construction Type: Reinforced Concrete
+Year Built: 1986
+Square Footage: 22,727 sq ft
+Number of Stories: 4
+Occupancy Type: Medical Office
+Roof Type: Metal
+Roof Age: 30 years
+Parking Spaces: 17
+
+COVERAGE REQUESTED:
+Coverage Type: General Liability
+Total Insured Value (TIV): $30,684,682
+Requested Coverage Limit: $29,277,482
+Deductible: $5,000
+Effective Date: 2026-02-11
+Expiration Date: 2027-02-11
+
+SAFETY & LOSS PREVENTION:
+Equipment: Fire Alarm
+Last Inspection Date: 2024-07-30
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-11-25   Roof Collapse      $    393,977  Roof structural failure due to age deterioration. Rebuild co
+
+Total Incurred Losses: $393,977 across 1 claim(s)
+
+ADDITIONAL NOTES:
+Located within 1 mile of active wildfire zone per CAL FIRE maps.
+
+--- END OF SUBMISSION ---

@@ -1,0 +1,51 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0056
+Date Received: 2026-01-13
+Broker: Patriot National (Andrew Moore)
+Broker Email: andrew.moore@patriotnational.com
+
+APPLICANT INFORMATION:
+Insured Name: Heritage Buildings LLC (Miami)
+DBA: Miami Multi-Family Residential Center
+FEIN: 43-8789281
+Contact: John Smith
+Phone: (302) 378-1646
+
+PROPERTY DETAILS:
+Address: 3942 Oak Ave, Miami, FL 33101
+Construction Type: Tilt-Up Concrete
+Year Built: 1966
+Square Footage: 41,097 sq ft
+Number of Stories: 5
+Occupancy Type: Medical Office
+Roof Type: Modified Bitumen
+Roof Age: 11 years
+Parking Spaces: 228
+
+COVERAGE REQUESTED:
+Coverage Type: Umbrella
+Total Insured Value (TIV): $6,545,345
+Requested Coverage Limit: $6,112,421
+Deductible: $5,000
+Effective Date: 2026-02-12
+Expiration Date: 2027-02-12
+
+SAFETY & LOSS PREVENTION:
+Equipment: None reported
+Last Inspection Date: 2025-08-27
+Inspection Grade: A
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2023-05-03   Roof Collapse      $    278,060  Roof structural failure due to snow load. Rebuild cost $278,
+2023-03-31   Vehicle Impact     $     18,814  Vehicle Impact incident resulting in $18,814 in damages.
+2021-01-20   Wind/Hail          $     49,698  Severe storm damage to roof and exterior. Siding damaged. Re
+
+Total Incurred Losses: $346,572 across 3 claim(s)
+
+ADDITIONAL NOTES:
+Property undergoing roof replacement - expected completion Q2 2026.
+
+--- END OF SUBMISSION ---

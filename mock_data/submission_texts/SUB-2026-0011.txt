@@ -1,0 +1,51 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0011
+Date Received: 2026-02-14
+Broker: Hub International (David Thompson)
+Broker Email: david.thompson@hubinternational.com
+
+APPLICANT INFORMATION:
+Insured Name: Granite Peak Properties (Fort Lauderdale)
+DBA: Fort Lauderdale Medical Office Center
+FEIN: 99-8612582
+Contact: Robert Kim
+Phone: (513) 457-4777
+
+PROPERTY DETAILS:
+Address: 8141 River Rd, Fort Lauderdale, FL 33301
+Construction Type: Frame
+Year Built: 1966
+Square Footage: 82,270 sq ft
+Number of Stories: 12
+Occupancy Type: Restaurant
+Roof Type: Metal
+Roof Age: 4 years
+Parking Spaces: 390
+
+COVERAGE REQUESTED:
+Coverage Type: Workers Comp
+Total Insured Value (TIV): $45,057,602
+Requested Coverage Limit: $39,401,371
+Deductible: $50,000
+Effective Date: 2026-03-27
+Expiration Date: 2027-03-27
+
+SAFETY & LOSS PREVENTION:
+Equipment: Security Cameras, Burglar Alarm, Flood Barriers, Emergency Lighting, Backup Generator
+Last Inspection Date: 2025-02-22
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-11-29   Wind/Hail          $    133,680  Hurricane damage to roof and exterior. Windows broken. Repai
+2021-08-22   Fire               $    235,086  Electrical panel fire resulting in extensive damage to struc
+2021-07-25   Theft              $     20,414  Break-in resulting in loss of inventory. Claimed amount $20,
+
+Total Incurred Losses: $389,180 across 3 claim(s)
+
+ADDITIONAL NOTES:
+Located within 1 mile of active wildfire zone per CAL FIRE maps.
+
+--- END OF SUBMISSION ---

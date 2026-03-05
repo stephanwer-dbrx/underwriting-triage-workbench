@@ -1,0 +1,50 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0038
+Date Received: 2026-01-18
+Broker: Lockton Companies (Michael Brown)
+Broker Email: michael.brown@locktoncompanies.com
+
+APPLICANT INFORMATION:
+Insured Name: Ironwood Capital Partners (Tucson)
+DBA: None
+FEIN: 71-6271120
+Contact: Jane Doe
+Phone: (607) 526-5775
+
+PROPERTY DETAILS:
+Address: 1852 Maple Ln, Tucson, AZ 85701
+Construction Type: Wood Frame
+Year Built: 1955
+Square Footage: 88,387 sq ft
+Number of Stories: 12
+Occupancy Type: Multi-Family Residential
+Roof Type: Shingle
+Roof Age: 26 years
+Parking Spaces: 134
+
+COVERAGE REQUESTED:
+Coverage Type: BOP
+Total Insured Value (TIV): $30,042,860
+Requested Coverage Limit: $24,046,932
+Deductible: $250,000
+Effective Date: 2026-02-20
+Expiration Date: 2027-02-20
+
+SAFETY & LOSS PREVENTION:
+Equipment: Smoke Detectors, Fire Extinguishers, Emergency Lighting
+Last Inspection Date: 2025-08-08
+Inspection Grade: B
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2024-10-10   Vehicle Impact     $     10,121  Vehicle Impact incident resulting in $10,121 in damages.
+2024-04-27   Flooding           $    119,333  Flash flood causing structural water damage. Total loss $119
+
+Total Incurred Losses: $129,454 across 2 claim(s)
+
+ADDITIONAL NOTES:
+Located within 1 mile of active wildfire zone per CAL FIRE maps.
+
+--- END OF SUBMISSION ---

@@ -1,0 +1,50 @@
+COMMERCIAL PROPERTY SUBMISSION
+==============================
+Submission ID: SUB-2026-0057
+Date Received: 2026-01-29
+Broker: Aon Risk Solutions (Sarah Chen)
+Broker Email: sarah.chen@aonrisksolutions.com
+
+APPLICANT INFORMATION:
+Insured Name: Ironwood Capital Partners (Boston)
+DBA: None
+FEIN: 65-5170429
+Contact: Maria Lopez
+Phone: (554) 879-7305
+
+PROPERTY DETAILS:
+Address: 1950 Sunset Blvd, Boston, MA 02101
+Construction Type: Masonry
+Year Built: 1960
+Square Footage: 5,240 sq ft
+Number of Stories: 14
+Occupancy Type: Mixed-Use
+Roof Type: Shingle
+Roof Age: 2 years
+Parking Spaces: 15
+
+COVERAGE REQUESTED:
+Coverage Type: Umbrella
+Total Insured Value (TIV): $47,782,769
+Requested Coverage Limit: $45,895,334
+Deductible: $100,000
+Effective Date: 2026-03-26
+Expiration Date: 2027-03-26
+
+SAFETY & LOSS PREVENTION:
+Equipment: Flood Barriers
+Last Inspection Date: 2024-08-09
+Inspection Grade: D
+
+PRIOR LOSS HISTORY (Last 5 Years):
+Date         Type                     Amount  Description
+--------------------------------------------------------------------------------
+2025-11-16   Wind/Hail          $     24,625  Severe storm damage to roof and exterior. Shingles torn off.
+2023-07-30   Vehicle Impact     $     38,554  Vehicle Impact incident resulting in $38,554 in damages.
+
+Total Incurred Losses: $63,179 across 2 claim(s)
+
+ADDITIONAL NOTES:
+Tenant is requesting expedited quote - competing offer from another carrier.
+
+--- END OF SUBMISSION ---
